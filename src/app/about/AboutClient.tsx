@@ -99,6 +99,16 @@ const TEAM_MEMBERS: TeamMember[] = [
     quote: "I believe growth comes from curiosity, consistency, and the courage to turn ideas into reality. Every new challenge is a chance to build something meaningful",
     linkedin: "https://www.linkedin.com/in/lipi-adhikari-48101a413",
     portfolio: "https://www.lipiadhikari.com.np/"
+  },
+  {
+    name: "Shrija B",
+    fullName: "Shrija Bajracharya ",
+    title: "Software Developer",
+    title: "UI/UX",
+    department: "Engineering",
+    quote: "Thoughtful digital experiences, made real",
+    linkedin: "https://www.linkedin.com/in/shrija-bajracharya-ba92122b9/",
+    portfolio: "https://www.shrija.com.np/"
   }
 ];
 
