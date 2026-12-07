@@ -94,7 +94,7 @@ const TEAM_MEMBERS: TeamMember[] = [
   {
     name: "Lipi A",
     fullName: "Lipi Adhikari",
-    title: "Software Developer"
+    title: "Software Developer",
     department: "Engineering",
     quote: "I believe growth comes from curiosity, consistency, and the courage to turn ideas into reality. Every new challenge is a chance to build something meaningful",
     linkedin: "https://www.linkedin.com/in/lipi-adhikari-48101a413",
