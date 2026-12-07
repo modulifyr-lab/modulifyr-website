@@ -104,7 +104,6 @@ const TEAM_MEMBERS: TeamMember[] = [
     name: "Shrija B",
     fullName: "Shrija Bajracharya ",
     title: "Software Developer",
-    title: "UI/UX",
     department: "Engineering",
     quote: "Thoughtful digital experiences, made real",
     linkedin: "https://www.linkedin.com/in/shrija-bajracharya-ba92122b9/",
