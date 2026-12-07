@@ -97,7 +97,7 @@ const TEAM_MEMBERS: TeamMember[] = [
     department: "Engineering",
     quote: "I believe growth comes from curiosity, consistency, and the courage to turn ideas into reality. Every new challenge is a chance to build something meaningful",
     linkedin: "https://www.linkedin.com/in/lipi-adhikari-48101a413",
-    protfolio: "https://www.lipiadhikari.com.np/"
+    portfolio: "https://www.lipiadhikari.com.np/"
   }
 ];
 
