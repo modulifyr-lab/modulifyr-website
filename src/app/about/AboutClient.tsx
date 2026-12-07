@@ -91,6 +91,14 @@ const TEAM_MEMBERS: TeamMember[] = [
     linkedin: "https://www.linkedin.com/in/deepika-c-9aa1713a0",
     department: "Sales",
   },
+  {
+    name: "Lipi A",
+    fullName: "Lipi Adhikari",
+    department: "Engineering",
+    quote: "I believe growth comes from curiosity, consistency, and the courage to turn ideas into reality. Every new challenge is a chance to build something meaningful",
+    linkdin: "https://www.linkedin.com/in/lipi-adhikari-48101a413",
+    protfolio: "https://www.lipiadhikari.com.np/"
+  }
 ];
 
 const TECH_STACK = [
