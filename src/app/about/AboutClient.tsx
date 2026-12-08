@@ -102,12 +102,20 @@ const TEAM_MEMBERS: TeamMember[] = [
   },
   {
     name: "Shrija B",
-    fullName: "Shrija Bajracharya ",
+    fullName: "Shrija Bajracharya",
     title: "Software Developer",
     department: "Engineering",
     quote: "Thoughtful digital experiences, made real",
     linkedin: "https://www.linkedin.com/in/shrija-bajracharya-ba92122b9/",
     portfolio: "https://www.shrija.com.np/"
+  },
+  {
+    name: "Sulochana P",
+    fullName: "Sulochana Pokhrel",
+    title: "Software Developer",
+    department: "Engineering",
+    quote: "I believe great software starts with empathy for the person using it. I love turning ideas into clean, intuitive interfaces that feel effortless",
+    linkedin: "http://www.linkedin.com/in/sulochana-pokhrel-72701b347"
   }
 ];
 
