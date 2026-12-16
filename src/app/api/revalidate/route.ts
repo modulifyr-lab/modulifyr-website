@@ -2,19 +2,35 @@
 // Called by n8n when a blog post is published, updated, OR deleted in Notion.
 // Triggers Next.js ISR on-demand revalidation so changes go live immediately.
 
+import { createHash, timingSafeEqual } from "node:crypto";
 import { NextRequest, NextResponse } from "next/server";
 import { revalidatePath } from "next/cache";
 
+function secretsMatch(provided: string | null, expected: string | undefined): boolean {
+  if (!provided || !expected) return false;
+  const providedHash = createHash("sha256").update(provided).digest();
+  const expectedHash = createHash("sha256").update(expected).digest();
+  return timingSafeEqual(providedHash, expectedHash);
+}
+
+const SAFE_SLUG_RE = /^[a-zA-Z0-9_-]{1,120}$/;
+
 export async function POST(req: NextRequest) {
   try {
-    // ── Secret token check ────────────────────────────────────────────────
+    // ── Secret token check (constant-time) ────────────────────────────────
     const secret = req.headers.get("x-revalidate-secret");
-    if (!secret || secret !== process.env.REVALIDATION_SECRET) {
+    if (!secretsMatch(secret, process.env.REVALIDATION_SECRET)) {
       return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
     }
 
     const body = await req.json().catch(() => ({}));
-    const slug = body?.slug as string | undefined;
+    const rawSlug = body?.slug;
+    if (rawSlug !== undefined && rawSlug !== null) {
+      if (typeof rawSlug !== "string" || !SAFE_SLUG_RE.test(rawSlug)) {
+        return NextResponse.json({ error: "Invalid slug" }, { status: 400 });
+      }
+    }
+    const slug = typeof rawSlug === "string" ? rawSlug : undefined;
 
     // ── Always revalidate the blog index ──────────────────────────────────
     // This handles both new posts appearing AND deleted posts disappearing.

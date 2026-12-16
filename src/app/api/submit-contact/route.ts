@@ -19,18 +19,22 @@ export async function POST(req: NextRequest) {
       );
     }
 
-    const body = await req.json();
+    const body = await req.json().catch(() => null);
+    if (!body || typeof body !== "object" || Array.isArray(body)) {
+      return NextResponse.json({ error: "Invalid request body" }, { status: 400 });
+    }
 
     // ── Honeypot: bots fill this field, humans don't ──────────────────────
-    if (body.website && String(body.website).trim() !== "") {
+    if (typeof body.website === "string" && body.website.trim() !== "") {
       logger.info("Contact form honeypot triggered", { ip });
       return NextResponse.json({ success: true }, { status: 200 });
     }
 
     // ── Required field validation ─────────────────────────────────────────
-    const required = ["name", "email", "subject", "message"];
+    const required = ["name", "email", "subject", "message"] as const;
     for (const field of required) {
-      if (!body[field] || String(body[field]).trim() === "") {
+      const value = body[field];
+      if (typeof value !== "string" || value.trim() === "") {
         return NextResponse.json({ error: `Missing required field: ${field}` }, { status: 400 });
       }
     }
@@ -42,11 +46,11 @@ export async function POST(req: NextRequest) {
     }
 
     // ── Max length validation (prevent payload abuse) ─────────────────────
-    if (String(body.name).length > 200)
+    if (body.name.length > 200)
       return NextResponse.json({ error: "Name is too long" }, { status: 400 });
-    if (String(body.subject).length > 300)
+    if (body.subject.length > 300)
       return NextResponse.json({ error: "Subject is too long" }, { status: 400 });
-    if (String(body.message).length > 5000)
+    if (body.message.length > 5000)
       return NextResponse.json(
         { error: "Message is too long (max 5000 characters)" },
         { status: 400 }

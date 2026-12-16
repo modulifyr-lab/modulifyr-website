@@ -22,17 +22,21 @@ export async function POST(req: NextRequest) {
     }
 
     const formData = await req.formData();
+    const getText = (key: string): string => {
+      const value = formData.get(key);
+      return typeof value === "string" ? value : "";
+    };
 
     const body = {
-      name: (formData.get("name") as string) || "",
-      email: (formData.get("email") as string) || "",
-      phone: (formData.get("phone") as string) || "",
-      role: (formData.get("role") as string) || "",
-      skills: (formData.get("skills") as string) || "",
-      portfolio_url: (formData.get("portfolio_url") as string) || "",
-      linkedin_url: (formData.get("linkedin_url") as string) || "",
-      cover_note: (formData.get("cover_note") as string) || "",
-      website: (formData.get("website") as string) || "",
+      name: getText("name"),
+      email: getText("email"),
+      phone: getText("phone"),
+      role: getText("role"),
+      skills: getText("skills"),
+      portfolio_url: getText("portfolio_url"),
+      linkedin_url: getText("linkedin_url"),
+      cover_note: getText("cover_note"),
+      website: getText("website"),
     };
 
     // ── Honeypot ──────────────────────────────────────────────────────────

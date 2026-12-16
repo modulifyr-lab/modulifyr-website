@@ -125,27 +125,54 @@ function pageToPost(page: NotionPage): BlogPost {
   };
 }
 
-function inlineToHtml(richTextArr: RichTextItem[]): string {
+export function escapeHtml(value: string): string {
+  return value
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&#39;");
+}
+
+export function sanitizeHttpUrl(rawUrl: string): string | null {
+  const trimmed = rawUrl.trim();
+  if (!trimmed) return null;
+  if (trimmed.startsWith("/")) {
+    return trimmed.startsWith("//") ? null : trimmed;
+  }
+  try {
+    const parsed = new URL(trimmed);
+    if (parsed.protocol === "http:" || parsed.protocol === "https:") {
+      return parsed.toString();
+    }
+    return null;
+  } catch {
+    return null;
+  }
+}
+
+export function inlineToHtml(richTextArr: RichTextItem[]): string {
   if (!Array.isArray(richTextArr)) return "";
   return richTextArr
     .map((span) => {
-      let text = (span.plain_text ?? "")
-        .replace(/&/g, "&amp;")
-        .replace(/</g, "&lt;")
-        .replace(/>/g, "&gt;");
+      let text = escapeHtml(span.plain_text ?? "");
       if (span.annotations?.bold) text = `<strong>${text}</strong>`;
       if (span.annotations?.italic) text = `<em>${text}</em>`;
       if (span.annotations?.underline) text = `<u>${text}</u>`;
       if (span.annotations?.strikethrough) text = `<s>${text}</s>`;
       if (span.annotations?.code) text = `<code>${text}</code>`;
-      if (span.href)
-        text = `<a href="${span.href}" class="notion-link" target="_blank" rel="noopener noreferrer">${text}</a>`;
+      if (span.href) {
+        const safeHref = sanitizeHttpUrl(span.href);
+        if (safeHref) {
+          text = `<a href="${escapeHtml(safeHref)}" class="notion-link" target="_blank" rel="noopener noreferrer">${text}</a>`;
+        }
+      }
       return text;
     })
     .join("");
 }
 
-function blocksToHtml(blocks: NotionBlock[]): string {
+export function blocksToHtml(blocks: NotionBlock[]): string {
   const parts: string[] = [];
   let inBulletList = false;
   let inNumberList = false;
@@ -191,11 +218,14 @@ function blocksToHtml(blocks: NotionBlock[]): string {
           `<li class="notion-li">${inlineToHtml(block.numbered_list_item?.rich_text ?? [])}</li>`
         );
         break;
-      case "code":
+      case "code": {
+        const rawLang = block.code?.language ?? "plain";
+        const safeLang = /^[a-z0-9_-]+$/i.test(rawLang) ? rawLang : "plain";
         parts.push(
-          `<pre class="notion-pre"><code class="notion-code language-${block.code?.language ?? "plain"}">${inlineToHtml(block.code?.rich_text ?? [])}</code></pre>`
+          `<pre class="notion-pre"><code class="notion-code language-${safeLang}">${inlineToHtml(block.code?.rich_text ?? [])}</code></pre>`
         );
         break;
+      }
       case "quote":
         parts.push(
           `<blockquote class="notion-quote">${inlineToHtml(block.quote?.rich_text ?? [])}</blockquote>`
@@ -205,28 +235,46 @@ function blocksToHtml(blocks: NotionBlock[]): string {
         parts.push(`<hr class="notion-hr" />`);
         break;
       case "callout": {
-        const emoji = block.callout?.icon?.emoji ?? "💡";
+        const emoji = escapeHtml(block.callout?.icon?.emoji ?? "💡");
         parts.push(
           `<div class="notion-callout"><span class="notion-callout-icon">${emoji}</span><div>${inlineToHtml(block.callout?.rich_text ?? [])}</div></div>`
         );
         break;
       }
       case "image": {
-        const url = block.image?.file?.url ?? block.image?.external?.url ?? "";
-        const caption = inlineToHtml(block.image?.caption ?? []);
+        const rawUrl = block.image?.file?.url ?? block.image?.external?.url ?? "";
+        const safeUrl = sanitizeHttpUrl(rawUrl);
+        if (!safeUrl) break;
+        const captionItems = block.image?.caption ?? [];
+        const altText = escapeHtml(captionItems.map((span) => span.plain_text ?? "").join(""));
+        const captionHtml = inlineToHtml(captionItems);
         parts.push(
-          `<figure class="notion-figure"><img src="${url}" alt="${caption}" class="notion-image" loading="lazy" />${caption ? `<figcaption class="notion-caption">${caption}</figcaption>` : ""}</figure>`
+          `<figure class="notion-figure"><img src="${escapeHtml(safeUrl)}" alt="${altText}" class="notion-image" loading="lazy" />${captionHtml ? `<figcaption class="notion-caption">${captionHtml}</figcaption>` : ""}</figure>`
         );
         break;
       }
       case "video": {
         const videoUrl = block.video?.external?.url ?? "";
-        if (videoUrl.includes("youtube") || videoUrl.includes("youtu.be")) {
-          const videoId = videoUrl.match(/(?:v=|youtu\.be\/)([^&?/]+)/)?.[1];
-          if (videoId)
-            parts.push(
-              `<div class="notion-video-wrapper"><iframe src="https://www.youtube.com/embed/${videoId}" allowfullscreen class="notion-video"></iframe></div>`
-            );
+        try {
+          const parsed = new URL(videoUrl);
+          const host = parsed.hostname.toLowerCase();
+          if (
+            host === "youtube.com" ||
+            host === "www.youtube.com" ||
+            host === "youtu.be"
+          ) {
+            const rawId =
+              host === "youtu.be"
+                ? parsed.pathname.slice(1).split("/")[0]
+                : parsed.searchParams.get("v") ?? "";
+            if (/^[A-Za-z0-9_-]{6,32}$/.test(rawId)) {
+              parts.push(
+                `<div class="notion-video-wrapper"><iframe src="https://www.youtube.com/embed/${rawId}" allowfullscreen class="notion-video"></iframe></div>`
+              );
+            }
+          }
+        } catch {
+          // Ignore invalid video URLs
         }
         break;
       }

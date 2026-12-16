@@ -21,18 +21,22 @@ export async function POST(req: NextRequest) {
       );
     }
 
-    const body = await req.json();
+    const body = await req.json().catch(() => null);
+    if (!body || typeof body !== "object" || Array.isArray(body)) {
+      return NextResponse.json({ error: "Invalid request body" }, { status: 400 });
+    }
 
     // ── Honeypot ──────────────────────────────────────────────────────────
-    if (body.website && String(body.website).trim() !== "") {
+    if (typeof body.website === "string" && body.website.trim() !== "") {
       logger.info("Proposal form honeypot triggered", { ip });
       return NextResponse.json({ success: true }, { status: 200 });
     }
 
     // ── Required field validation ─────────────────────────────────────────
-    const required = ["name", "company", "email", "industry", "project_type", "budget", "message"];
+    const required = ["name", "company", "email", "industry", "project_type", "budget", "message"] as const;
     for (const field of required) {
-      if (!body[field] || String(body[field]).trim() === "") {
+      const value = body[field];
+      if (typeof value !== "string" || value.trim() === "") {
         return NextResponse.json({ error: `Missing required field: ${field}` }, { status: 400 });
       }
     }
@@ -44,11 +48,11 @@ export async function POST(req: NextRequest) {
     }
 
     // ── Max length validation ─────────────────────────────────────────────
-    if (String(body.name).length > 200)
+    if (body.name.length > 200)
       return NextResponse.json({ error: "Name is too long" }, { status: 400 });
-    if (String(body.company).length > 300)
+    if (body.company.length > 300)
       return NextResponse.json({ error: "Company name is too long" }, { status: 400 });
-    if (String(body.message).length > 8000)
+    if (body.message.length > 8000)
       return NextResponse.json(
         { error: "Message is too long (max 8000 characters)" },
         { status: 400 }
@@ -74,7 +78,8 @@ export async function POST(req: NextRequest) {
 
     // ── Region code validation and normalization ───────────────────────────
     const allowedRegionCodes: string[] = [...REGION_CODES, "not_selected"];
-    const incomingRegionCode = body.region_code ? String(body.region_code).trim() : "";
+    const incomingRegionCode =
+      typeof body.region_code === "string" ? body.region_code.trim() : "";
     if (incomingRegionCode && !allowedRegionCodes.includes(incomingRegionCode)) {
       return NextResponse.json({ error: "Invalid region" }, { status: 400 });
     }
@@ -82,11 +87,11 @@ export async function POST(req: NextRequest) {
     const outgoingRegion = incomingRegionCode === "NP" ? "Nepal / South Asia" : "International";
     const outgoingRegionCode = incomingRegionCode === "NP" ? "nepal" : "international";
     const outgoingRegionLabel =
-      body.region && String(body.region).trim() !== ""
-        ? String(body.region).trim()
+      typeof body.region === "string" && body.region.trim() !== ""
+        ? body.region.trim()
         : "Not selected";
 
-    const cleanedBudget = String(body.budget)
+    const cleanedBudget = body.budget
       .replace(/,/g, "")
       .replace(/\u00A0/g, " ")
       .trim();
@@ -95,7 +100,7 @@ export async function POST(req: NextRequest) {
       name: body.name.trim(),
       company: body.company.trim(),
       email: body.email.trim().toLowerCase(),
-      phone: body.phone?.trim() || "Not provided",
+      phone: typeof body.phone === "string" && body.phone.trim() ? body.phone.trim() : "Not provided",
       industry: body.industry,
       project_type: body.project_type,
       budget: cleanedBudget,

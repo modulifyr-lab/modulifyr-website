@@ -56,8 +56,9 @@ export async function isRateLimited(ip: string, limit = 5, windowMs = 60_000): P
 
     // Sliding window via sorted set
     // ZADD + ZREMRANGEBYSCORE + ZCARD in a pipeline
+    const member = `${now}-${crypto.randomUUID()}`;
     const pipeline = [
-      ["ZADD", key, String(now), `${now}`],
+      ["ZADD", key, String(now), member],
       ["ZREMRANGEBYSCORE", key, "-inf", String(windowStart)],
       ["ZCARD", key],
       ["EXPIRE", key, String(windowSeconds * 2)],

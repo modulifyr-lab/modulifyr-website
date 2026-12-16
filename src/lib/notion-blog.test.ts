@@ -72,4 +72,48 @@ describe("notion-blog helpers (pure functions)", () => {
     const post = await getPostBySlug("any-slug");
     expect(post).toBeNull();
   });
+
+  // ── Link, image, and video sanitization ────────────────────────────────────
+  it("blocks javascript: and data: links and escapes attribute breakouts in inlineToHtml", async () => {
+    const { inlineToHtml } = await import("./notion-blog");
+
+    const xssLink = inlineToHtml([
+      { plain_text: "Click me", href: 'javascript:alert(1)" onclick="alert(2)' },
+    ]);
+    expect(xssLink).not.toContain("javascript:");
+    expect(xssLink).not.toContain("onclick=");
+    expect(xssLink).toBe("Click me");
+
+    const safeLink = inlineToHtml([
+      { plain_text: "Docs", href: 'https://modulifyr.com/?q="test"' },
+    ]);
+    expect(safeLink).toContain('href="https://modulifyr.com/?q=%22test%22"');
+  });
+
+  it("drops unsafe image URLs and escapes image alt text in blocksToHtml", async () => {
+    const { blocksToHtml } = await import("./notion-blog");
+
+    const unsafeImg = blocksToHtml([
+      {
+        type: "image",
+        image: {
+          external: { url: "javascript:alert(1)" },
+          caption: [{ plain_text: 'bad" onerror="alert(1)' }],
+        },
+      },
+    ]);
+    expect(unsafeImg).toBe("");
+
+    const safeImg = blocksToHtml([
+      {
+        type: "image",
+        image: {
+          external: { url: "https://modulifyr.com/image.png" },
+          caption: [{ plain_text: 'Diagram "v1"', annotations: { bold: true } }],
+        },
+      },
+    ]);
+    expect(safeImg).toContain('alt="Diagram &quot;v1&quot;"');
+    expect(safeImg).toContain("<figcaption class=\"notion-caption\"><strong>Diagram &quot;v1&quot;</strong></figcaption>");
+  });
 });
