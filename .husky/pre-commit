@@ -1,2 +1,3 @@
+node scripts/security-check.mjs
 bunx lint-staged
 bun test

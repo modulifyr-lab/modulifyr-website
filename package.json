@@ -14,7 +14,8 @@
     "test:ui": "vitest --ui",
     "test:coverage": "vitest run --coverage",
     "prepare": "husky",
-    "doctor": "npx react-doctor@latest"
+    "doctor": "npx react-doctor@latest",
+    "security:check": "node scripts/security-check.mjs"
   },
   "lint-staged": {
     "**/*.{ts,tsx}": [
