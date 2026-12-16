@@ -64,7 +64,7 @@ jobs:
         #   bun audit
 
       - name: Run tests
-        run: bun test
+        run: bunx vitest run
         env:
           # Provide test-safe env vars so API route tests don't fail on missing config
           NODE_ENV: test

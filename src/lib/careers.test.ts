@@ -36,19 +36,11 @@ describe("careers library", () => {
 
   it("has the exact default open roles and seats", () => {
     const openRoles = getOpenRoles();
-    expect(openRoles).toHaveLength(3);
+    expect(openRoles).toHaveLength(1);
 
     const bdr = openRoles.find((r) => r.title === "Business Development Representative");
     expect(bdr).toBeDefined();
-    expect(bdr?.seats).toBe(2);
-
-    const fs = openRoles.find((r) => r.title === "Full-Stack Engineer");
-    expect(fs).toBeDefined();
-    expect(fs?.seats).toBe(5);
-
-    const content = openRoles.find((r) => r.title === "Content Lead");
-    expect(content).toBeDefined();
-    expect(content?.seats).toBe(2);
+    expect(bdr?.seats).toBe(6);
   });
 
   it("asserts every open role has integer seats >= 1, and closed roles have seats === 0", () => {
@@ -62,13 +54,9 @@ describe("careers library", () => {
     }
   });
 
-  it("returns exactly Engineering, Sales & Partnerships, Growth & Marketing in CAREER_DEPARTMENTS order by default", () => {
+  it("returns only Sales & Partnerships in CAREER_DEPARTMENTS order by default", () => {
     const depts = getOpenRolesByDepartment();
-    expect(depts.map((d) => d.department.label)).toEqual([
-      "Engineering",
-      "Sales & Partnerships",
-      "Growth & Marketing",
-    ]);
+    expect(depts.map((d) => d.department.label)).toEqual(["Sales & Partnerships"]);
   });
 
   it("handles custom role array with closed role properly", () => {
@@ -100,7 +88,7 @@ describe("careers library", () => {
   });
 
   it("calculates total open seats and formats seats correctly", () => {
-    expect(getTotalOpenSeats()).toBe(9);
+    expect(getTotalOpenSeats()).toBe(6);
     expect(formatSeats(1)).toBe("1 seat open");
     expect(formatSeats(5)).toBe("5 seats open");
   });

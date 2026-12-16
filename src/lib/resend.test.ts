@@ -25,7 +25,9 @@ describe("resend newsletter helpers", () => {
     process.env.RESEND_API_KEY = "re_test_key";
     process.env.RESEND_AUDIENCE_ID = "aud_123";
 
-    const fetchSpy = vi.spyOn(globalThis, "fetch").mockResolvedValueOnce(
+    const fetchSpy = vi.spyOn(globalThis, "fetch");
+    fetchSpy.mockClear();
+    fetchSpy.mockResolvedValueOnce(
       new Response(JSON.stringify({ id: "contact_1" }), { status: 200 })
     );
 

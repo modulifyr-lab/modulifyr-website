@@ -72,7 +72,7 @@ export const CAREER_ROLES: readonly CareerRole[] = [
   { title: "Lead Engineer", department: "engineering", open: false, seats: 0 },
   { title: "Backend Engineer", department: "engineering", open: false, seats: 0 },
   { title: "Frontend Engineer", department: "engineering", open: false, seats: 0 },
-  { title: "Full-Stack Engineer", department: "engineering", open: true, seats: 0 },
+  { title: "Full-Stack Engineer", department: "engineering", open: false, seats: 0 },
   { title: "DevOps Engineer", department: "engineering", open: false, seats: 0 },
   { title: "Cloud Infrastructure Engineer", department: "engineering", open: false, seats: 0 },
   { title: "Security Engineer", department: "engineering", open: false, seats: 0 },
@@ -85,7 +85,7 @@ export const CAREER_ROLES: readonly CareerRole[] = [
   { title: "Product Manager", department: "product", open: false, seats: 0 },
   { title: "Senior Product Manager", department: "product", open: false, seats: 0 },
   { title: "UX Designer", department: "product", open: false, seats: 0 },
-  { title: "UI Designer", department: "product", open: true, seats: 0 },
+  { title: "UI Designer", department: "product", open: false, seats: 0 },
   { title: "Product Designer", department: "product", open: false, seats: 0 },
   { title: "UX Researcher", department: "product", open: false, seats: 0 },
   { title: "Design Lead", department: "product", open: false, seats: 0 },
@@ -153,7 +153,7 @@ export const CAREER_ROLES: readonly CareerRole[] = [
   { title: "Content Strategist", department: "growth-marketing", open: false, seats: 0 },
   { title: "SEO Specialist", department: "growth-marketing", open: false, seats: 0 },
   { title: "Paid Acquisition Specialist", department: "growth-marketing", open: false, seats: 0 },
-  { title: "Content Lead", department: "growth-marketing", open: true, seats: 2 },
+  { title: "Content Lead", department: "growth-marketing", open: false, seats: 0 },
 
   // revenue-analytics (2)
   { title: "Data Analyst", department: "revenue-analytics", open: false, seats: 0 },
