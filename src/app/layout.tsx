@@ -12,6 +12,7 @@ import { THEME_STORAGE_KEY } from "@/lib/theme";
 import { DM_Sans, Syne, Inter } from "next/font/google";
 import { Navbar } from "../components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
+import { Analytics } from "@vercel/analytics/next";
 
 const dmSans = DM_Sans({
   variable: "--font-dm-sans",
@@ -173,6 +174,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
             </LanguageProvider>
           </RegionProvider>
         </ThemeProvider>
+        <Analytics />
       </body>
     </html>
   );

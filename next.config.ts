@@ -11,8 +11,8 @@ const securityHeaders = [
     value: [
       "default-src 'self'",
 
-      // Scripts: self + GTM + Google Analytics
-      "script-src 'self' 'unsafe-inline' 'unsafe-eval' https://www.googletagmanager.com https://www.google-analytics.com",
+      // Scripts: self + GTM + Google Analytics + Vercel Analytics (dev/preview)
+      "script-src 'self' 'unsafe-inline' 'unsafe-eval' https://www.googletagmanager.com https://www.google-analytics.com https://va.vercel-scripts.com",
 
       // Styles: self + Google Fonts
       "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
@@ -26,8 +26,8 @@ const securityHeaders = [
       // Frames: Google Maps
       "frame-src https://maps.google.com https://www.google.com",
 
-      // Connections: self + Analytics + GTM
-      "connect-src 'self' https://www.google-analytics.com https://www.googletagmanager.com",
+      // Connections: self + Analytics + GTM + Vercel Insights
+      "connect-src 'self' https://www.google-analytics.com https://www.googletagmanager.com https://vitals.vercel-insights.com",
 
       "worker-src 'self' blob:",
     ].join("; "),
