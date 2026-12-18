@@ -13,6 +13,7 @@ import { DM_Sans, Syne, Inter } from "next/font/google";
 import { Navbar } from "../components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { Analytics } from "@vercel/analytics/next";
+import { SpeedInsights } from "@vercel/speed-insights/next";
 
 const dmSans = DM_Sans({
   variable: "--font-dm-sans",
@@ -175,6 +176,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
           </RegionProvider>
         </ThemeProvider>
         <Analytics />
+        <SpeedInsights />
       </body>
     </html>
   );
