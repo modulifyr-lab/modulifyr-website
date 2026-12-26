@@ -49,7 +49,7 @@ export function NewsletterForm() {
 
   return (
     <div className="space-y-2.5 pt-2">
-      <div className="font-sans text-xs font-semibold tracking-wide text-[#2D738D] uppercase dark:text-[#FFC24B]">
+      <div className="text-amber-text font-sans text-xs font-semibold tracking-wide uppercase">
         Engineering Insights
       </div>
 
@@ -124,11 +124,11 @@ export function NewsletterForm() {
         </form>
       )}
 
-      <div className="flex items-center gap-1.5 text-[11px] leading-snug text-slate-500 dark:text-slate-400">
-        <ShieldCheck className="h-3.5 w-3.5 shrink-0 text-[#2D738D] dark:text-cyan-400" aria-hidden="true" />
+      <div className="flex items-center gap-1.5 text-[11px] leading-snug text-slate-600 dark:text-slate-300">
+        <ShieldCheck className="text-cta h-3.5 w-3.5 shrink-0" aria-hidden="true" />
         <div>
           Occasional notes only. No tracking or spam ·{" "}
-          <Link href="/privacy" className="underline underline-offset-2 hover:text-[#2D738D] dark:hover:text-cyan-400">
+          <Link href="/privacy" className="hover:text-cta underline underline-offset-2">
             Privacy
           </Link>
         </div>

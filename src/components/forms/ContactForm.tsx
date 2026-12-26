@@ -103,11 +103,11 @@ export function ContactForm() {
           <div className="grid grid-cols-1 items-start gap-12 lg:grid-cols-12">
             {/* Left Hero Details */}
             <div className="space-y-6 lg:col-span-6">
-              <span className="text-caption1 font-bold tracking-wider text-[#2D738D] uppercase">
+              <span className="text-caption1 text-cta font-bold tracking-wider uppercase">
                 GET IN TOUCH
               </span>
               <h1 className="text-h1 text-foreground leading-[1.1] font-bold">
-                Let&apos;s Talk About <span className="text-[#6FA8B8]">Your Project</span>.
+                Let&apos;s Talk About <span className="text-cta">Your Project</span>.
               </h1>
               <p className="text-body1 text-text-alt leading-relaxed">
                 Whether you have a clear spec or just a problem you&apos;re trying to solve, reach

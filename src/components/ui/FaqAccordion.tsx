@@ -20,8 +20,8 @@ interface FaqAccordionProps {
 
 export function FaqAccordion({
   items = DEFAULT_FAQ_ITEMS,
-  founderImage = "/founder.jpg",
-  founderAlt = "Modulifyr founder",
+  founderImage = "/rijan-mainali.jpg",
+  founderAlt = "Rijan Mainali, Founder of Modulifyr",
 }: FaqAccordionProps) {
   // Multiple rows can be open at the same time
   const [openIndices, setOpenIndices] = useState<number[]>([]);
@@ -39,7 +39,7 @@ export function FaqAccordion({
           {/* Left column: header + contact card */}
           <div className="flex flex-col gap-8 sm:gap-10 lg:gap-10">
             <div className="space-y-2">
-              <span className="text-h5 block font-medium text-[#F5A524]">FAQ</span>
+              <span className="text-h5 text-amber-text block font-medium">FAQ</span>
               <h2 className="text-foreground text-3xl leading-tight sm:text-4xl">
                 Questions before you start
               </h2>
@@ -55,7 +55,7 @@ export function FaqAccordion({
                   alt={founderAlt}
                   width={96}
                   height={96}
-                  className="h-20 w-20 shrink-0 self-center rounded-full object-cover sm:h-20 sm:w-20 sm:self-start lg:h-24 lg:w-24"
+                  className="h-20 w-20 shrink-0 self-center rounded-full object-cover object-[50%_25%] sm:h-20 sm:w-20 sm:self-start lg:h-24 lg:w-24"
                 />
                 <div className="min-w-0 flex-1 space-y-4">
                   <div className="space-y-2 text-center sm:space-y-3 sm:text-left">
@@ -70,7 +70,7 @@ export function FaqAccordion({
                   <Button
                     href={BOOKING_URL}
                     external
-                    className="inline-flex w-full cursor-pointer items-center justify-center gap-2 rounded-full border border-[#2D738D] bg-transparent px-4 py-3 text-sm font-medium text-[#3A9BBF] transition-colors duration-150 ease-in hover:bg-[#2D738D]/10 sm:px-5"
+                    className="border-cta text-cta hover:bg-cta/10 inline-flex w-full cursor-pointer items-center justify-center gap-2 rounded-full border bg-transparent px-4 py-3 text-sm font-medium transition-colors duration-150 ease-in sm:px-5"
                   >
                     <Phone className="h-4 w-4 shrink-0" />
                     Book a free Discovery Call

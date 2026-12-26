@@ -1,4 +1,5 @@
 import { Metadata } from "next";
+import { getDemosWithScreenshots } from "@/lib/demos-server";
 import WorkClient from "./WorkClient";
 
 export const metadata: Metadata = {
@@ -24,5 +25,6 @@ export const metadata: Metadata = {
 };
 
 export default function WorkPage() {
-  return <WorkClient />;
+  const demos = getDemosWithScreenshots();
+  return <WorkClient demos={demos} />;
 }

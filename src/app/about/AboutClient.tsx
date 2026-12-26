@@ -164,11 +164,11 @@ export default function AboutClient() {
       {/* ── 1. HERO SECTION ────────────────────────────────────────────────── */}
       <section className="bg-bg-main border-border-main border-b py-20 transition-colors duration-300 md:py-28">
         <div className="container-custom max-w-4xl space-y-6 text-center">
-          <span className="text-caption1 font-bold tracking-wider text-[#2D738D] uppercase">
+          <span className="text-caption1 text-cta font-bold tracking-wider uppercase">
             ABOUT MODULIFYR
           </span>
           <h1 className="text-h1 text-foreground leading-[1.1] font-bold">
-            We Build the Systems That <span className="text-[#6FA8B8]">Keep Working</span>.
+            We Build the Systems That <span className="text-cta">Keep Working</span>.
           </h1>
           <p className="text-body1 text-text-alt mx-auto max-w-2xl leading-relaxed">
             We started Modulifyr after seeing businesses outgrow software faster than vendors could
@@ -190,7 +190,7 @@ export default function AboutClient() {
       <section className="bg-bg-alt/40 border-border-main border-b py-24 transition-colors duration-300">
         <div className="container-custom space-y-12">
           <div className="mx-auto max-w-3xl space-y-3 text-center">
-            <span className="text-caption1 font-bold tracking-wider text-[#2D738D] uppercase">
+            <span className="text-caption1 text-cta font-bold tracking-wider uppercase">
               OUR PRINCIPLES
             </span>
             <h2 className="text-h2 text-foreground font-bold">The way we build matters.</h2>
@@ -223,7 +223,7 @@ export default function AboutClient() {
       <section className="bg-bg-main border-border-main border-b py-24 transition-colors duration-300">
         <div className="container-custom space-y-12">
           <div className="mx-auto max-w-3xl space-y-3 text-center">
-            <span className="text-caption1 font-bold tracking-wider text-[#2D738D] uppercase">
+            <span className="text-caption1 text-cta font-bold tracking-wider uppercase">
               OUR APPROACH
             </span>
             <h2 className="text-h2 text-foreground font-bold">
@@ -240,7 +240,7 @@ export default function AboutClient() {
                 key={step.number}
                 className="bg-bg-alt border-border-main space-y-4 rounded-2xl border p-8 shadow-sm"
               >
-                <span className="text-h3 block font-extrabold text-[#2D738D]">{step.number}</span>
+                <span className="text-h3 text-cta block font-extrabold">{step.number}</span>
                 <h3 className="text-h4 text-foreground font-bold">{step.title}</h3>
                 <p className="text-body2 text-text-alt leading-relaxed">{step.desc}</p>
               </div>
@@ -253,7 +253,7 @@ export default function AboutClient() {
       <section className="bg-bg-alt/40 border-border-main border-b py-24 transition-colors duration-300">
         <div className="container-custom space-y-12">
           <div className="mx-auto max-w-3xl space-y-3 text-center">
-            <span className="text-caption1 font-bold tracking-wider text-[#2D738D] uppercase">
+            <span className="text-caption1 text-cta font-bold tracking-wider uppercase">
               BOOTSTRAPPED
             </span>
             <h2 className="text-h2 text-foreground font-bold">
@@ -287,7 +287,7 @@ export default function AboutClient() {
                     </div>
                     <div>
                       <h3 className="text-h5 text-foreground font-bold">{member.fullName}</h3>
-                      <p className="text-caption1 font-semibold text-[#2D738D]">{member.title}</p>
+                      <p className="text-caption1 text-cta font-semibold">{member.title}</p>
                       <p className="text-caption2 text-text-dim">{member.department}</p>
                     </div>
                   </div>
@@ -349,7 +349,7 @@ export default function AboutClient() {
       <section className="bg-bg-main border-border-main border-b py-24 transition-colors duration-300">
         <div className="container-custom grid items-center gap-12 lg:grid-cols-2">
           <div className="space-y-4">
-            <span className="text-caption1 font-bold tracking-wider text-[#2D738D] uppercase">
+            <span className="text-caption1 text-cta font-bold tracking-wider uppercase">
               RECOGNITION
             </span>
             <h2 className="text-h2 text-foreground font-bold">
@@ -384,7 +384,7 @@ export default function AboutClient() {
       <section className="bg-bg-main border-border-main border-b py-24 transition-colors duration-300">
         <div className="container-custom space-y-12">
           <div className="mx-auto max-w-3xl space-y-3 text-center">
-            <span className="text-caption1 font-bold tracking-wider text-[#2D738D] uppercase">
+            <span className="text-caption1 text-cta font-bold tracking-wider uppercase">
               TECH STACK
             </span>
             <h2 className="text-h2 text-foreground font-bold">
@@ -460,12 +460,9 @@ export default function AboutClient() {
           </div>
 
           <div className="flex flex-wrap justify-center gap-4 pt-2">
-            <Button
-              href="/contact"
-              className="inline-flex w-full cursor-pointer items-center justify-center gap-2 rounded-full border border-white/25 bg-gradient-to-r from-[#4BA3C3] to-[#8CCBDB] px-8 py-3.5 text-base font-semibold text-white shadow-[inset_0_1px_0_rgba(255,255,255,0.35),0_8px_24px_-8px_rgba(75,163,195,0.6)] transition-all duration-150 ease-in hover:brightness-110 sm:w-auto"
-            >
+            <Button href="/contact" className="w-full sm:w-auto sm:px-8">
               Talk to experts
-              <ArrowRight className="ml-2 inline h-4 w-4" />
+              <ArrowRight className="h-4 w-4 shrink-0" />
             </Button>
             <Button href="/careers" variant="outline" className="w-full sm:w-auto">
               View Open Roles

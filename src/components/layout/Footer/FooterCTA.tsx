@@ -17,7 +17,7 @@ export function FooterCTA() {
             Book a Free Consultation with Our Experts
           </h3>
 
-          <p className="text-sm leading-relaxed text-slate-400">
+          <p className="text-sm leading-relaxed text-slate-300">
             Unlock scalable systems and lasting digital infrastructure. Let's build your next
             chapter together.
           </p>

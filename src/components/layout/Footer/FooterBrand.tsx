@@ -19,7 +19,7 @@ export function FooterBrand() {
         <span className="font-syne text-2xl tracking-tight text-white">Modulifyr</span>
       </Link>
 
-      <p className="max-w-sm text-justify text-sm leading-relaxed text-slate-400">
+      <p className="max-w-sm text-justify text-sm leading-relaxed text-slate-300">
         Strategy Sprints, fast Launch Kit websites, and Automation Layers — built with clarity from
         Nepal for clients worldwide.
       </p>

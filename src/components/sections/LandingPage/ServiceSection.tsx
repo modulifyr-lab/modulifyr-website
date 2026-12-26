@@ -115,14 +115,10 @@ function LaunchKitMicroDemo() {
             <div className="text-on-surface-variant text-xs">
               Local SEO structure · 100% code &amp; domain ownership
             </div>
-            <div className="grid grid-cols-3 gap-2 pt-2 text-center text-[11px] font-semibold tabular-nums">
+            <div className="grid grid-cols-2 gap-2 pt-2 text-center text-[11px] font-semibold tabular-nums">
               <div className="border-border-base rounded-lg border p-2">
                 <p className="text-cta">3–7 Days</p>
                 <p className="text-on-surface-variant">Delivery</p>
-              </div>
-              <div className="border-border-base rounded-lg border p-2">
-                <p className="text-cta">&lt; 1.2s</p>
-                <p className="text-on-surface-variant">Load Time</p>
               </div>
               <div className="border-border-base rounded-lg border p-2">
                 <p className="text-cta">SEO</p>
@@ -346,7 +342,6 @@ export function ServicesSection() {
   };
 
   const priceRange = formatPackageRange(activeService.pkgKey, displayRegion);
-  const customAppsMin = displayRegion === "NP" ? "NPR 45,000+" : "$600+ USD";
   const carePrice = formatMonthlyCarePrice(displayRegion);
 
   return (
@@ -355,7 +350,7 @@ export function ServicesSection() {
         {/* Header + Currency Switcher */}
         <div className="mb-12 flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
           <div className="max-w-2xl">
-            <span className="font-sans text-sm font-semibold tracking-wider text-[#FFC24B] uppercase">
+            <span className="text-amber-text font-sans text-sm font-semibold tracking-wider uppercase">
               Our Services
             </span>
             <h2 className="text-on-background mt-2 text-3xl leading-[1.12] font-bold sm:text-4xl">
@@ -471,7 +466,7 @@ export function ServicesSection() {
                 </p>
               </div>
               <Link
-                href="#scope-estimator"
+                href="/services#scope-estimator"
                 className="text-cta text-xs font-semibold whitespace-nowrap hover:underline"
               >
                 Customize in Estimator →
@@ -490,7 +485,7 @@ export function ServicesSection() {
         <div className="border-border-base bg-surface mt-8 flex flex-col justify-between gap-6 rounded-3xl border p-6 shadow-sm sm:p-8 lg:flex-row lg:items-center">
           <div className="max-w-3xl space-y-2">
             <div className="flex flex-wrap items-center gap-3">
-              <span className="text-xs font-bold tracking-wider text-[#FFC24B] uppercase">
+              <span className="text-amber-text text-xs font-bold tracking-wider uppercase">
                 Custom Web Apps &amp; White-Label Agency Builds
               </span>
               <span className="text-cta text-xs font-semibold">
@@ -502,17 +497,15 @@ export function ServicesSection() {
               build for your agency?
             </h3>
             <p className="text-on-surface-variant text-sm leading-relaxed">
-              Scoped per project after a free call (from{" "}
-              <strong className="text-on-background">{customAppsMin}</strong>). Ideal for global
-              agencies needing reliable TypeScript delivery or growing businesses ready for custom
-              portals.
+              Scoped per project after a free call. Ideal for global agencies needing reliable
+              TypeScript delivery or growing businesses ready for custom portals.
             </p>
           </div>
           <div className="shrink-0">
             <Button
               href={BOOKING_URL}
               external
-              className="bg-cta text-on-cta w-auto! max-w-none! px-6 whitespace-nowrap"
+              className="w-auto! max-w-none! px-6 whitespace-nowrap"
             >
               Book a Free 20-Min Checkup
               <CalendarCheck className="h-4 w-4 shrink-0" />

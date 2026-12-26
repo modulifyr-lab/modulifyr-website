@@ -20,7 +20,7 @@ export function LogoMarquee({ tags = DEFAULT_CAPABILITY_TAGS }: LogoMarqueeProps
   const duplicatedLogos = [...tags, ...tags, ...tags, ...tags];
 
   return (
-    <div className="w-full overflow-hidden border-y border-[#334F90]/40 bg-[#334F9066] py-6 transition-colors duration-300">
+    <div className="w-full overflow-hidden border-y border-[#304778] bg-[#304778] py-6 transition-colors duration-300">
       <style
         dangerouslySetInnerHTML={{
           __html: `
@@ -54,7 +54,7 @@ export function LogoMarquee({ tags = DEFAULT_CAPABILITY_TAGS }: LogoMarqueeProps
               {logo.name}
             </span>
 
-            <span className="text-accent-amber text-2xl font-bold">✦</span>
+            <span className="text-2xl font-bold text-[#FFC24B]">✦</span>
           </div>
         ))}
       </div>

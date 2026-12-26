@@ -172,7 +172,7 @@ export default function CapabilitiesClient() {
           <div className="max-w-4xl">
             <Reveal variant="fade-up">
               <h1 className="font-heading mb-6 text-4xl font-bold md:text-6xl">
-                TypeScript Is the <span className="text-[#2D738D]">Spine of the Company</span>
+                TypeScript Is the <span className="text-[#8CCBDA]">Spine of the Company</span>
               </h1>
             </Reveal>
             <Reveal variant="fade-up" delay={100}>

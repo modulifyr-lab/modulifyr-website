@@ -72,8 +72,7 @@ const REASONS: Reason[] = [
   },
   {
     title: "Pay as we Build",
-    description:
-      "Pay as work is delivered, so you can see progress, manage costs, and avoid large upfront commitments.",
+    description: "Pay in agreed milestones, so you can see progress and manage costs.",
     icon: <PayAsYouBuildIcon />,
   },
   {
@@ -98,7 +97,7 @@ export function WhyModulifyrSection() {
       <div className="container-custom relative">
         {/* Header */}
         <div className="max-w-4xl">
-          <span className="font-sans text-sm font-semibold tracking-wider text-[#FFC24B] uppercase">
+          <span className="text-amber-text font-sans text-sm font-semibold tracking-wider uppercase">
             Why Modulifyr
           </span>
 

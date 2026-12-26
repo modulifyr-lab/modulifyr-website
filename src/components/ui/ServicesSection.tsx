@@ -25,7 +25,6 @@ const SERVICE_SUBTITLES: Record<Service["slug"], string> = {
 export function ServicesSection() {
   const { region, setRegion } = useRegion();
   const displayRegion = region ?? "NP";
-  const customAppsMin = displayRegion === "NP" ? "NPR 45,000+" : "$600+ USD";
   const carePrice = formatMonthlyCarePrice(displayRegion);
 
   return (
@@ -34,11 +33,11 @@ export function ServicesSection() {
         {/* Section Header */}
         <div className="mx-auto mb-10 max-w-3xl space-y-3 text-center sm:mb-14">
           <div className="flex flex-wrap items-center justify-center gap-3">
-            <span className="text-caption1 font-bold tracking-wider text-[#2D738D] uppercase">
+            <span className="text-caption1 text-cta font-bold tracking-wider uppercase">
               OUR SERVICES
             </span>
             {FOUNDING_SLOTS_REMAINING > 0 && (
-              <span className="rounded-full border border-[#4FB6C6]/40 bg-[#4FB6C6]/10 px-3 py-0.5 text-xs font-bold text-[#2D738D] dark:text-[#8CCBDA]">
+              <span className="border-cta/30 bg-cta/10 text-on-cta-container rounded-full border px-3 py-0.5 text-xs font-bold">
                 {FOUNDING_SLOTS_REMAINING} Founding Client slots remaining
               </span>
             )}
@@ -69,9 +68,7 @@ export function ServicesSection() {
                     type="button"
                     onClick={() => setRegion(code)}
                     className={`cursor-pointer rounded-lg px-2.5 py-1 text-xs font-bold transition-colors ${
-                      isSelected
-                        ? "bg-[#2D738D] text-white"
-                        : "text-text-alt hover:text-foreground"
+                      isSelected ? "bg-cta text-on-cta" : "text-text-alt hover:text-foreground"
                     }`}
                   >
                     {REGIONS[code].currency}
@@ -108,7 +105,7 @@ export function ServicesSection() {
               >
                 <div className="space-y-3">
                   <div>
-                    <span className="text-xs font-bold tracking-wider text-[#2D738D] uppercase">
+                    <span className="text-cta text-xs font-bold tracking-wider uppercase">
                       0{index + 1}. {SERVICE_SUBTITLES[service.slug]}
                     </span>
                     <h2 className="text-foreground mt-1 text-2xl font-bold">{service.title}</h2>
@@ -126,7 +123,7 @@ export function ServicesSection() {
                       <div className="text-caption2 text-text-dim font-bold tracking-wider uppercase">
                         Starts at (Founding 20% off)
                       </div>
-                      <div className="mt-1 text-2xl font-extrabold text-[#3B9AB8] tabular-nums">
+                      <div className="text-cta mt-1 text-2xl font-extrabold tabular-nums">
                         {startingAmount}+
                       </div>
                       <div className="text-caption2 text-text-alt mt-1">
@@ -140,7 +137,7 @@ export function ServicesSection() {
                       <div className="text-caption2 text-text-dim font-bold tracking-wider uppercase">
                         Starts at
                       </div>
-                      <div className="mt-1 text-2xl font-extrabold text-[#3B9AB8] tabular-nums">
+                      <div className="text-cta mt-1 text-2xl font-extrabold tabular-nums">
                         {startingAmount}+
                       </div>
                       <div className="text-caption2 text-text-alt mt-1">
@@ -153,7 +150,7 @@ export function ServicesSection() {
                       <div className="text-caption2 text-text-dim font-bold tracking-wider uppercase">
                         Free 20-Min Checkup first
                       </div>
-                      <div className="mt-1 text-2xl font-extrabold text-[#3B9AB8] tabular-nums">
+                      <div className="text-cta mt-1 text-2xl font-extrabold tabular-nums">
                         {priceRange}
                       </div>
                       <div className="text-caption2 text-text-alt mt-1">
@@ -167,14 +164,14 @@ export function ServicesSection() {
                   <Button
                     href={serviceDetailHref(service)}
                     variant="outline"
-                    className="max-w-none! flex-1"
+                    className="max-w-none! flex-1 whitespace-nowrap"
                   >
                     View details
                   </Button>
                   <Button
                     href={serviceRequestHref(service)}
                     variant="primary"
-                    className="max-w-none! flex-1"
+                    className="max-w-none! flex-1 whitespace-nowrap"
                   >
                     Request proposal
                   </Button>
@@ -188,10 +185,10 @@ export function ServicesSection() {
         <div className="bg-bg-alt border-border-main mt-10 flex flex-col justify-between gap-6 rounded-2xl border p-8 shadow-sm lg:flex-row lg:items-center">
           <div className="min-w-0 max-w-3xl flex-1 space-y-2">
             <div className="flex flex-wrap items-center gap-3">
-              <span className="text-xs font-bold tracking-wider text-[#E8A33D] uppercase">
+              <span className="text-amber-text text-xs font-bold tracking-wider uppercase">
                 Custom Web Apps &amp; White-Label Agency Builds
               </span>
-              <span className="text-xs font-semibold text-[#2D738D]">
+              <span className="text-cta text-xs font-semibold">
                 Optional Monthly Care &amp; Lead-Ops: {carePrice}/mo
               </span>
             </div>
@@ -200,9 +197,8 @@ export function ServicesSection() {
               build for your agency?
             </h2>
             <p className="text-body2 text-text-alt leading-relaxed">
-              Scoped per project after a free call (from{" "}
-              <strong className="text-foreground">{customAppsMin}</strong>). Clean code ownership
-              and direct engineering communication for businesses and agency partners.
+              Scoped per project after a free call. Clean code ownership and direct engineering
+              communication for businesses and agency partners.
             </p>
           </div>
           <div className="shrink-0">

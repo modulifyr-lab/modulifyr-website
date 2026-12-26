@@ -5,12 +5,12 @@ import { BOOKING_URL } from "@/lib/links";
 export function FooterBook() {
   return (
     <div className="flex flex-col gap-4">
-      <h4 className="font-sans text-sm leading-[110%] font-normal tracking-normal text-[#FFC24B]">
+      <h2 className="text-amber-text font-sans text-sm leading-[110%] font-normal tracking-normal">
         Book a Free Consultation with Our Expert
-      </h4>
+      </h2>
 
-      <div className="flex flex-col gap-3 text-sm text-slate-400">
-        Unlock scalable systems and lasting digital infrastructure, let's build your next chapter
+      <div className="flex flex-col gap-3 text-sm text-slate-300">
+        Unlock scalable systems and lasting digital infrastructure, let&apos;s build your next chapter
         together.
       </div>
 

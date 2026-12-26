@@ -178,11 +178,11 @@ export function ScopeEstimatorSection() {
         <div className="mb-12 flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
           <div className="max-w-2xl">
             <div className="flex flex-wrap items-center gap-3">
-              <span className="font-sans text-sm font-semibold tracking-wider text-[#E8A33D] uppercase">
+              <span className="text-amber-text font-sans text-sm font-semibold tracking-wider uppercase">
                 Transparent Pricing &amp; Scope Estimator
               </span>
               {FOUNDING_SLOTS_REMAINING > 0 && (
-                <span className="rounded-full border border-[#4FB6C6]/40 bg-[#4FB6C6]/10 px-3 py-0.5 text-xs font-bold text-[#2D738D] dark:text-[#8CCBDA]">
+                <span className="border-cta/30 bg-cta/10 text-on-cta-container rounded-full border px-3 py-0.5 text-xs font-bold">
                   {FOUNDING_SLOTS_REMAINING} Founding Client slots remaining
                 </span>
               )}

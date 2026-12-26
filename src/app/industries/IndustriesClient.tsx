@@ -170,13 +170,13 @@ export default function IndustriesClient() {
         <div className="container-custom">
           <div className="max-w-4xl">
             <Reveal variant="fade-scale">
-              <span className="text-[#2D738D] mb-4 block text-xs font-bold tracking-widest uppercase">
+              <span className="text-[#8CCBDA] mb-4 block text-xs font-bold tracking-widest uppercase">
                 Sector Coverage
               </span>
             </Reveal>
             <Reveal variant="fade-up" delay={100}>
               <h1 className="font-heading mb-8 text-4xl font-bold text-white md:text-6xl">
-                Practical Digital Upgrades <span className="text-[#2D738D]">Across Sectors</span>
+                Practical Digital Upgrades <span className="text-[#8CCBDA]">Across Sectors</span>
               </h1>
             </Reveal>
             <Reveal variant="fade-up" delay={200}>

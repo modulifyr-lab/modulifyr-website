@@ -254,13 +254,13 @@ export function RFPForm() {
         <div className="container-custom">
           <div className="max-w-4xl">
             <Reveal variant="fade-scale">
-              <span className="mb-4 block text-xs font-bold tracking-widest text-[#2D738D] uppercase">
+              <span className="mb-4 block text-xs font-bold tracking-widest text-[#8CCBDA] uppercase">
                 Request for Proposal
               </span>
             </Reveal>
             <Reveal variant="fade-up" delay={100}>
               <h1 className="font-heading mb-6 text-4xl font-bold text-white md:text-6xl">
-                Tell Us About Your <span className="text-[#2D738D]">System</span>
+                Tell Us About Your <span className="text-[#8CCBDA]">System</span>
               </h1>
             </Reveal>
             <Reveal variant="fade-up" delay={200}>

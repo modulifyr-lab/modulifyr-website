@@ -143,7 +143,7 @@ export default function TechnicalStandardsPage() {
               Engineering Standards
             </span>
             <h1 className="font-heading mb-8 text-4xl leading-tight font-bold md:text-6xl">
-              The Standard Every <span className="text-[#2D738D]">Project Must Meet</span>
+              The Standard Every <span className="text-[#8CCBDA]">Project Must Meet</span>
             </h1>
             <p className="text-text-muted max-w-3xl text-xl leading-relaxed">
               These are not aspirational guidelines — they are minimum requirements applied to every

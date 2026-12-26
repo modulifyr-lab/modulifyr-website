@@ -29,7 +29,7 @@ export function CtaSection() {
             <div className="mt-8 flex w-full flex-col items-center justify-center gap-4 sm:mt-10 sm:w-auto sm:flex-row">
               <Button
                 href="/request-proposal"
-                className="inline-flex w-full cursor-pointer items-center justify-center gap-2 rounded-full border border-white/25 bg-gradient-to-r from-[#4BA3C3] to-[#8CCBDB] px-8 py-3.5 text-base font-semibold text-white shadow-[inset_0_1px_0_rgba(255,255,255,0.35),0_8px_24px_-8px_rgba(75,163,195,0.6)] transition-all duration-150 ease-in hover:brightness-110 sm:w-auto"
+                className="bg-cta text-on-cta inline-flex w-full cursor-pointer items-center justify-center gap-2 rounded-full px-8 py-3.5 text-base font-semibold transition-opacity duration-150 ease-in hover:opacity-90 sm:w-auto"
               >
                 Request a Proposal
                 <ArrowRight className="h-4 w-4 shrink-0" />
@@ -37,7 +37,7 @@ export function CtaSection() {
               <Button
                 href={BOOKING_URL}
                 external
-                className="inline-flex w-full cursor-pointer items-center justify-center rounded-full border border-[#2D738D] bg-transparent px-10 py-3.5 text-base font-normal text-[#3A9BBF] transition-colors duration-150 ease-in hover:bg-[#2D738D]/10 sm:w-auto"
+                className="border-cta text-cta hover:bg-cta/10 inline-flex w-full cursor-pointer items-center justify-center rounded-full border bg-transparent px-10 py-3.5 text-base font-semibold transition-colors duration-150 ease-in sm:w-auto"
               >
                 Schedule Discovery Call
               </Button>

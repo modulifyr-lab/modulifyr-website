@@ -1,6 +1,7 @@
 "use client";
 
 import { ServicesSection } from "@/components/ui/ServicesSection";
+import { ScopeEstimatorSection } from "@/components/sections/LandingPage/ScopeEstimatorSection";
 import { ArrowRight } from "lucide-react";
 import { BOOKING_URL } from "@/lib/links";
 import { Button } from "@/components/Button";
@@ -11,11 +12,14 @@ export default function ServicesClient() {
       {/* ── 1. SERVICES SECTION ────────────────────────────────────────────── */}
       <ServicesSection />
 
-      {/* ── 2. CTA BANNER ─────────────────────────────────────────────────── */}
+      {/* ── 2. SCOPE ESTIMATOR ─────────────────────────────────────────────── */}
+      <ScopeEstimatorSection />
+
+      {/* ── 3. CTA BANNER ─────────────────────────────────────────────────── */}
       <section className="bg-bg-alt/50 border-border-main border-t py-16 transition-colors duration-300 sm:py-24">
         <div className="container-custom max-w-3xl space-y-5 text-center sm:space-y-6">
           <h2 className="text-h2 text-foreground font-bold">
-            Not Sure Where to <span className="text-[#E8A33D]">Start</span>?
+            Not Sure Where to <span className="text-amber-text">Start</span>?
           </h2>
           <p className="text-body2 sm:text-body1 text-text-alt leading-relaxed">
             Every project starts with a Free 20-Minute Checkup call. Need a fast website? Start with

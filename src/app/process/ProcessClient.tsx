@@ -87,7 +87,7 @@ export default function ProcessClient() {
           <div className="max-w-3xl">
             <Reveal variant="fade-up">
               <h1 className="font-heading text-foreground mb-6 text-4xl font-bold md:text-6xl">
-                Transparency Through <span className="text-[#2D738D]">Process</span>
+                Transparency Through <span className="text-cta">Process</span>
               </h1>
             </Reveal>
             <Reveal variant="fade-up" delay={100}>
@@ -174,13 +174,13 @@ export default function ProcessClient() {
           <div className="grid grid-cols-1 items-center gap-16 lg:grid-cols-2">
             <div className="flex flex-col gap-8">
               <Reveal variant="fade-scale">
-                <span className="w-fit rounded bg-[#2D738D]/20 px-3 py-1 text-xs font-bold tracking-widest text-[#2D738D] uppercase">
+                <span className="w-fit rounded bg-[#8CCBDA]/15 px-3 py-1 text-xs font-bold tracking-widest text-[#8CCBDA] uppercase">
                   Recommended Entry Point
                 </span>
               </Reveal>
               <Reveal variant="fade-up" delay={100}>
                 <h2 className="font-heading text-4xl font-bold md:text-5xl">
-                  Start With a <span className="text-[#2D738D]">Strategy Sprint</span>
+                  Start With a <span className="text-[#8CCBDA]">Strategy Sprint</span>
                 </h2>
               </Reveal>
               <Reveal variant="fade-up" delay={200}>

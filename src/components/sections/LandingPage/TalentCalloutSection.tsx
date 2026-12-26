@@ -20,7 +20,7 @@ export function TalentCalloutSection() {
         <div className="grid grid-cols-1 items-stretch gap-10 lg:grid-cols-12 lg:gap-12">
           {/* LEFT: Talent Value Proposition */}
           <div className="flex flex-col justify-center space-y-5 lg:col-span-7">
-            <span className="font-sans text-sm font-semibold tracking-wider text-[#FFC24B] uppercase">
+            <span className="text-amber-text font-sans text-sm font-semibold tracking-wider uppercase">
               Build With Modulifyr
             </span>
 

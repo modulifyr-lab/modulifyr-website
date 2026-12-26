@@ -1,7 +1,7 @@
-import { CalendarCheck, CheckCircle, Clock, DollarSign, PlayCircle } from "lucide-react";
+import { CalendarCheck, CheckCircle, Clock, DollarSign, MessageCircle, PlayCircle } from "lucide-react";
 import Link from "next/link";
 import { Button } from "@/components/Button";
-import { BOOKING_URL } from "@/lib/links";
+import { BOOKING_URL, WHATSAPP_HREF } from "@/lib/links";
 
 const PERSPECTIVE_GRID_SRC = "/Perspective-Grid.png";
 
@@ -65,22 +65,32 @@ export function HeroSection() {
           </p>
 
           {/* Primary & Secondary Actions */}
-          <div className="flex flex-wrap items-center justify-center gap-4 pt-2">
+          <div className="flex w-full flex-col items-center justify-center gap-3 pt-2 sm:w-auto sm:flex-row sm:flex-wrap sm:gap-4">
             <Button
               href={BOOKING_URL}
               external
-              className="bg-cta text-on-cta w-auto! max-w-none! shrink-0 px-7 whitespace-nowrap transition-colors duration-150 hover:opacity-90"
+              className="w-full max-w-none! shrink-0 px-7 whitespace-nowrap sm:w-auto!"
             >
               Book a Free 20-Min Checkup
               <CalendarCheck className="h-4 w-4 shrink-0" />
             </Button>
 
+            <Button
+              href={WHATSAPP_HREF}
+              external
+              variant="outline"
+              className="w-full max-w-none! shrink-0 px-7 whitespace-nowrap sm:w-auto!"
+            >
+              <MessageCircle className="h-4 w-4 shrink-0" />
+              Message on WhatsApp
+            </Button>
+
             <Link
               href="/work"
-              className="border-cta text-cta hover:bg-cta/10 inline-flex h-12 shrink-0 items-center justify-center gap-2 rounded-[28px] border px-6 text-sm font-semibold whitespace-nowrap transition-colors duration-150"
+              className="text-cta inline-flex h-12 shrink-0 items-center justify-center gap-2 px-3 text-sm font-semibold whitespace-nowrap underline-offset-4 transition-colors duration-150 hover:underline"
             >
               <PlayCircle className="h-4 w-4 shrink-0" />
-              Watch Working Demos
+              See Demo Sites
             </Link>
           </div>
 

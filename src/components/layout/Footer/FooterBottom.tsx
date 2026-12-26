@@ -21,7 +21,7 @@ const SOCIAL_LINKS = [
 
 export function FooterBottom() {
   return (
-    <div className="flex flex-col items-center justify-between gap-4 border-t border-slate-800/80 pt-8 text-sm text-slate-500 sm:flex-row">
+    <div className="flex flex-col items-center justify-between gap-4 border-t border-slate-800/80 pt-8 text-sm text-slate-300 sm:flex-row">
       <div className="flex items-center gap-4 pt-1">
         {SOCIAL_LINKS.map((social) => {
           const Icon = social.icon;
@@ -33,7 +33,7 @@ export function FooterBottom() {
               target="_blank"
               rel="noopener noreferrer"
               aria-label={social.label}
-              className="flex h-9 w-9 items-center justify-center transition-all duration-200 hover:text-slate-400"
+              className="flex h-9 w-9 items-center justify-center transition-all duration-200 hover:text-white"
             >
               <Icon className="h-6 w-6" />
             </a>
@@ -43,15 +43,15 @@ export function FooterBottom() {
       <p className="text-center">Copyright © 2026 Modulifyr Enterprise Pvt. Ltd. All rights reserved.</p>
 
       <div className="flex flex-wrap items-center justify-center gap-6">
-        <Link href="/privacy" className="transition-colors hover:text-slate-400">
+        <Link href="/privacy" className="transition-colors hover:text-white">
           Privacy
         </Link>
 
-        <Link href="/terms" className="transition-colors hover:text-slate-400">
+        <Link href="/terms" className="transition-colors hover:text-white">
           Terms
         </Link>
 
-        <Link href="/cookie-policy" className="transition-colors hover:text-slate-400">
+        <Link href="/cookie-policy" className="transition-colors hover:text-white">
           Cookies
         </Link>
       </div>

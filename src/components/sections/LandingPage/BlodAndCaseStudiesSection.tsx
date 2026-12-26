@@ -41,7 +41,7 @@ export function BlogAndCaseStudiesSection() {
         {/* Header */}
         <div className="mb-12 flex flex-col justify-between gap-6 md:flex-row md:items-center">
           <div className="max-w-2xl">
-            <span className="font-sans text-sm font-semibold tracking-wider text-[#FFC24B] uppercase">
+            <span className="text-amber-text font-sans text-sm font-semibold tracking-wider uppercase">
               Insights &amp; Proof
             </span>
             <h2 className="text-on-background mt-2 text-3xl leading-[1.1] font-bold sm:text-4xl">
@@ -76,7 +76,6 @@ export function BlogAndCaseStudiesSection() {
                     fill
                     sizes="(max-width: 768px) 100vw, 33vw"
                     className="object-cover transition-transform duration-500 group-hover:scale-105"
-                    priority={index === 0}
                   />
                 </div>
 
@@ -84,7 +83,7 @@ export function BlogAndCaseStudiesSection() {
                   <p className="text-cta text-xs font-semibold tracking-wider uppercase">
                     {post.tag}
                   </p>
-                  <h3 className="text-on-background mt-2 text-lg leading-snug font-bold transition-colors duration-200 group-hover:text-[#4FB6C6]">
+                  <h3 className="text-on-background group-hover:text-cta mt-2 text-lg leading-snug font-bold transition-colors duration-200">
                     {post.title}
                   </h3>
                   <p className="text-on-surface-variant mt-2.5 text-sm leading-relaxed">

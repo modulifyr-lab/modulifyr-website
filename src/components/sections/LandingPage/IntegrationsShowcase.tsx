@@ -102,10 +102,10 @@ export function IntegrationsShowcase() {
   return (
     <section className="bg-background text-on-background relative overflow-hidden py-20 transition-colors duration-300 md:py-24">
       <div className="container-custom">
-        <div className="grid items-center gap-12 lg:grid-cols-12 lg:gap-16">
+        <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-12 lg:gap-16">
           {/* LEFT: copy */}
-          <div className="lg:col-span-5">
-            <span className="font-sans text-sm font-semibold tracking-wider text-[#FFC24B] uppercase">
+          <div className="min-w-0 lg:col-span-5">
+            <span className="text-amber-text font-sans text-sm font-semibold tracking-wider uppercase">
               Nepal &amp; Global Ecosystem
             </span>
             <h2 className="text-on-background mt-3 text-3xl leading-[1.15] font-bold sm:text-4xl">
@@ -128,7 +128,7 @@ export function IntegrationsShowcase() {
 
           {/* RIGHT: scrolling integration rows */}
           <div
-            className="integration-rows flex flex-col gap-5 lg:col-span-7"
+            className="integration-rows min-w-0 flex flex-col gap-5 lg:col-span-7"
             role="group"
             aria-label="Supported integrations including eSewa, Khalti, Fonepay, Google Workspace, Zoho CRM, Click-to-WhatsApp, Sparrow SMS, Telegram, AWS, PostgreSQL, GitHub, Slack"
           >

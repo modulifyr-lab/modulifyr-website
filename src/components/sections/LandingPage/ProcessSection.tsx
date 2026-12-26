@@ -105,7 +105,7 @@ export function ProcessSection() {
       <div className="container-custom">
         {/* Header */}
         <div className="mb-12 max-w-full">
-          <span className="font-sans text-[20px] leading-[110%] font-normal text-[#FFC24B]">
+          <span className="text-amber-text font-sans text-[20px] leading-[110%] font-normal">
             THE PROCESS
           </span>
           <h2 className="text-on-background mt-2 text-4xl leading-[1.1] font-bold">
@@ -148,7 +148,7 @@ export function ProcessSection() {
                 >
                   <span
                     className={`text-sm font-medium tabular-nums transition-colors duration-300 ${
-                      isActive ? "text-[#4FB6C6]" : "text-on-surface-variant/60"
+                      isActive ? "text-cta" : "text-on-surface-variant"
                     }`}
                   >
                     {step.id}
@@ -157,7 +157,7 @@ export function ProcessSection() {
                     className={`text-2xl font-bold transition-colors duration-300 md:text-[28px] ${
                       isActive
                         ? "text-on-background"
-                        : "text-on-surface-variant/50 group-hover:text-on-surface-variant"
+                        : "text-on-surface-variant group-hover:text-on-background"
                     }`}
                   >
                     {step.title}
@@ -199,7 +199,7 @@ export function ProcessSection() {
               <ul className="mt-8 flex flex-col gap-3">
                 {current.deliverables.map((item) => (
                   <li key={item} className="text-on-background flex items-center gap-3 text-base">
-                    <Check className="h-4 w-4 shrink-0 text-[#4FB6C6]" aria-hidden="true" />
+                    <Check className="text-cta h-4 w-4 shrink-0" aria-hidden="true" />
                     {item}
                   </li>
                 ))}

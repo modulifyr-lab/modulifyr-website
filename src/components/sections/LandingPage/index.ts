@@ -7,5 +7,6 @@ export { ProcessSection } from "./ProcessSection";
 export { IntegrationsShowcase } from "./IntegrationsShowcase";
 export { FeaturedCaseStudy } from "./FeaturedCaseStudy";
 export { BlogAndCaseStudiesSection } from "./BlodAndCaseStudiesSection";
+export { WhoBuildsThisSection } from "./WhoBuildsThisSection";
 export { TalentCalloutSection } from "./TalentCalloutSection";
 export { CtaSection } from "./CTABanner";

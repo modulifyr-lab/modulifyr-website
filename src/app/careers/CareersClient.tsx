@@ -70,11 +70,11 @@ export default function CareersClient() {
       {/* ── 1. HERO SECTION ────────────────────────────────────────────────── */}
       <section className="bg-bg-main border-border-main border-b py-20 transition-colors duration-300 md:py-28">
         <div className="container-custom max-w-4xl space-y-6 text-center">
-          <span className="text-caption1 font-bold tracking-wider text-[#2D738D] uppercase">
+          <span className="text-caption1 text-cta font-bold tracking-wider uppercase">
             CAREERS
           </span>
           <h1 className="text-h1 text-foreground leading-[1.1] font-bold">
-            Join us as we build <span className="text-[#6FA8B8]">Modulifyr</span>.
+            Join us as we build <span className="text-cta">Modulifyr</span>.
           </h1>
           <p className="text-body1 text-text-alt mx-auto max-w-2xl leading-relaxed">
             We&apos;re building Modulifyr from the ground up and looking for people who want to

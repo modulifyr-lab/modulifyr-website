@@ -3,11 +3,11 @@ import {
   LogoMarquee,
   WhyModulifyrSection,
   ServicesSection,
-  ScopeEstimatorSection,
   ProcessSection,
   IntegrationsShowcase,
   FeaturedCaseStudy,
   BlogAndCaseStudiesSection,
+  WhoBuildsThisSection,
   CtaSection,
 } from "@/components/sections/LandingPage";
 import { FaqAccordion } from "@/components/ui/FaqAccordion";
@@ -37,25 +37,25 @@ export default function Home() {
       {/* 4. Interactive Services & Micro-Demos */}
       <ServicesSection />
 
-      {/* 5. Interactive Scope & Budget Estimator */}
-      <ScopeEstimatorSection />
-
-      {/* 6. 5-Phase Engineering Process */}
+      {/* 5. 5-Phase Engineering Process */}
       <ProcessSection />
 
-      {/* 7. Nepal & Global Integrations */}
+      {/* 6. Nepal & Global Integrations */}
       <IntegrationsShowcase />
 
-      {/* 8. Featured Internal Build */}
+      {/* 7. Demo Sites */}
       <FeaturedCaseStudy />
 
-      {/* 9. Insights, Standards & Guides */}
+      {/* 8. Insights, Standards & Guides */}
       <BlogAndCaseStudiesSection />
+
+      {/* 9. Who builds this */}
+      <WhoBuildsThisSection />
 
       {/* 10. FAQ Accordion */}
       <FaqAccordion />
 
-      {/* 12. Final Conversion Banner */}
+      {/* 11. Final Conversion Banner */}
       <CtaSection />
     </div>
   );

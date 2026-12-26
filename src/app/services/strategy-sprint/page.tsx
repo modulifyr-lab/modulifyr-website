@@ -121,8 +121,8 @@ export default function StrategySprintPage() {
           <div className="max-w-3xl">
             <Reveal variant="fade-scale">
               <div className="mb-4 flex items-center gap-2">
-                <Search className="h-6 w-6 text-[#2D738D]" />
-                <span className="text-xs font-bold tracking-widest text-[#2D738D] uppercase">
+                <Search className="h-6 w-6 text-[#8CCBDA]" />
+                <span className="text-xs font-bold tracking-widest text-[#8CCBDA] uppercase">
                   03 · Digitalization Consulting &amp; Tool Audit
                 </span>
               </div>
@@ -209,7 +209,7 @@ export default function StrategySprintPage() {
                     Consulting &amp; Audit Tiers
                   </h2>
                   {FOUNDING_SLOTS_REMAINING > 0 && (
-                    <span className="rounded-full border border-[#4FB6C6]/40 bg-[#4FB6C6]/10 px-3 py-0.5 text-xs font-bold text-[#2D738D]">
+                    <span className="border-cta/30 bg-cta/10 text-on-cta-container rounded-full border px-3 py-0.5 text-xs font-bold">
                       {FOUNDING_SLOTS_REMAINING} Founding Client slots remaining
                     </span>
                   )}
@@ -264,7 +264,7 @@ export default function StrategySprintPage() {
 
                   <div>
                     <h3 className="text-foreground mb-1 text-base font-bold">{tier.name}</h3>
-                    <div className="font-heading text-2xl font-bold text-[#2D738D] tabular-nums">
+                    <div className="font-heading text-cta text-2xl font-bold tabular-nums">
                       {formatTierPriceActive("strategySprint", tier.tierKey, activeRegion)}
                     </div>
                     {FOUNDING_SLOTS_REMAINING > 0 && (
@@ -275,7 +275,7 @@ export default function StrategySprintPage() {
                         </span>
                       </p>
                     )}
-                    <div className="text-brand-teal mt-2 flex items-center gap-1.5 text-xs font-semibold uppercase">
+                    <div className="text-cta mt-2 flex items-center gap-1.5 text-xs font-semibold uppercase">
                       <Clock className="h-3 w-3" /> {tier.duration}
                     </div>
                   </div>
