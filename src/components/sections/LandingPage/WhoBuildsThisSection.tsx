@@ -2,26 +2,19 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 
-const OTHER_TEAM_MEMBERS = [
-  { fullName: "Deepika Chauhan", title: "Business Development Representative" },
-  { fullName: "Lipi Adhikari", title: "Software Developer" },
-  { fullName: "Shrija Bajracharya", title: "Software Developer" },
-  { fullName: "Sulochana Pokhrel", title: "Software Developer" },
-] as const;
-
 export function WhoBuildsThisSection() {
   return (
     <section className="bg-bg-alt/60 border-border-base border-y py-20 transition-colors duration-300 md:py-24">
       <div className="container-custom">
         <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-12 lg:gap-16">
-          {/* LEFT: Founder, intro, team */}
+          {/* LEFT: Founder, intro */}
           <div className="space-y-6 lg:col-span-6">
             <div>
               <span className="text-amber-text font-sans text-sm font-semibold tracking-wider uppercase">
                 Bootstrapped · Birtamode, Nepal
               </span>
               <h2 className="text-on-background mt-2 text-3xl leading-[1.12] font-bold sm:text-4xl">
-                Who builds this
+                Who&apos;s behind Modulifyr
               </h2>
             </div>
 
@@ -46,23 +39,6 @@ export function WhoBuildsThisSection() {
               Birtamode-1, Jhapa, Nepal. We build modular web apps, fast sites, and reliable
               automations with direct engineering and no account-manager layers.
             </p>
-
-            <div className="border-border-base space-y-3 border-t pt-5">
-              <p className="text-on-surface-variant text-xs font-semibold tracking-wider uppercase">
-                Team
-              </p>
-              <ul className="grid grid-cols-1 gap-3 sm:grid-cols-2">
-                {OTHER_TEAM_MEMBERS.map((member) => (
-                  <li
-                    key={member.fullName}
-                    className="border-border-base bg-surface rounded-xl border px-4 py-3"
-                  >
-                    <p className="text-on-background text-sm font-bold">{member.fullName}</p>
-                    <p className="text-on-surface-variant text-xs">{member.title}</p>
-                  </li>
-                ))}
-              </ul>
-            </div>
 
             <div>
               <Link
