@@ -345,7 +345,7 @@ export function ServicesSection() {
   const carePrice = formatMonthlyCarePrice(displayRegion);
 
   return (
-    <section className="bg-background text-on-background relative overflow-hidden py-20 transition-colors duration-300 md:py-24">
+    <section className="bg-background text-on-background relative overflow-hidden py-14 transition-colors duration-300 md:py-16">
       <div className="container-custom">
         {/* Header + Currency Switcher */}
         <div className="mb-12 flex flex-col justify-between gap-6 lg:flex-row lg:items-end">

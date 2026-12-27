@@ -131,8 +131,8 @@ export default function LaunchKitPage() {
           <div className="max-w-3xl">
             <Reveal variant="fade-scale">
               <div className="mb-4 flex items-center gap-2">
-                <Globe className="text-brand-teal h-6 w-6" />
-                <span className="text-brand-teal text-xs font-bold tracking-widest uppercase">
+                <Globe className="text-cta h-6 w-6" />
+                <span className="text-cta text-xs font-bold tracking-widest uppercase">
                   01 · Fast Business Websites
                 </span>
               </div>
@@ -293,7 +293,7 @@ export default function LaunchKitPage() {
                     <ul className="space-y-2">
                       {tier.included.map((d, j) => (
                         <li key={j} className="text-text-secondary flex items-start gap-2 text-sm">
-                          <CheckCircle2 className="text-brand-teal mt-0.5 h-4 w-4 shrink-0" />
+                          <CheckCircle2 className="text-cta mt-0.5 h-4 w-4 shrink-0" />
                           {d}
                         </li>
                       ))}
@@ -365,7 +365,7 @@ export default function LaunchKitPage() {
                   <Reveal variant="fade-up" delay={200}>
                     <div className="flex gap-4">
                       <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#2D738D]/10">
-                        <CheckCircle2 className="h-5 w-5 text-[#2D738D]" />
+                        <CheckCircle2 className="h-5 w-5 text-cta" />
                       </div>
                       <div>
                         <h3 className="text-foreground mb-1 text-sm font-bold">
@@ -447,17 +447,17 @@ export default function LaunchKitPage() {
           <Reveal variant="fade-scale">
             <div className="border-border-base bg-bg-alt max-w-3xl rounded-2xl border p-8">
               <div className="mb-4 flex items-start gap-3">
-                <AlertCircle className="mt-0.5 h-5 w-5 shrink-0 text-[#2D738D]" />
+                <AlertCircle className="mt-0.5 h-5 w-5 shrink-0 text-cta" />
                 <h3 className="text-foreground font-bold">What you provide &amp; own</h3>
               </div>
               <ul className="text-text-secondary space-y-2 text-sm">
                 <li className="flex items-start gap-2">
-                  <ChevronRight className="mt-0.5 h-4 w-4 shrink-0 text-[#2D738D]" />
+                  <ChevronRight className="mt-0.5 h-4 w-4 shrink-0 text-cta" />
                   Your business text, photos, and logo before build starts (plus timely feedback on
                   draft previews)
                 </li>
                 <li className="flex items-start gap-2">
-                  <ChevronRight className="mt-0.5 h-4 w-4 shrink-0 text-[#2D738D]" />
+                  <ChevronRight className="mt-0.5 h-4 w-4 shrink-0 text-cta" />
                   Your domain name and hosting accounts stay registered directly in your name at
                   cost, so you always stay in control
                 </li>

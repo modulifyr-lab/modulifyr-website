@@ -1,6 +1,6 @@
 import { ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/Button";
-import { BOOKING_URL } from "@/lib/links";
+import { BOOKING_URL, WHATSAPP_HREF } from "@/lib/links";
 
 export function CtaSection() {
   return (
@@ -19,27 +19,28 @@ export function CtaSection() {
           />
 
           <div className="relative z-10 mx-auto flex max-w-4xl flex-col items-center text-center">
-            <h2 className="text-foreground text-4xl leading-tight font-semibold tracking-tight sm:text-5xl lg:text-7xl">
-              Ready To Build Together?
+            <h2 className="text-foreground text-4xl leading-tight font-semibold tracking-tight sm:text-5xl lg:text-5xl">
+              Tell us what is slowing you down.
             </h2>
             <p className="text-body1 text-foreground mt-4 sm:mt-5 sm:text-lg">
-              Better technology starts here.
+              A free 20-minute call. No commitment.
             </p>
 
             <div className="mt-8 flex w-full flex-col items-center justify-center gap-4 sm:mt-10 sm:w-auto sm:flex-row">
               <Button
-                href="/request-proposal"
+                href={BOOKING_URL}
+                external
                 className="bg-cta text-on-cta inline-flex w-full cursor-pointer items-center justify-center gap-2 rounded-full px-8 py-3.5 text-base font-semibold transition-opacity duration-150 ease-in hover:opacity-90 sm:w-auto"
               >
-                Request a Proposal
+                Book a Free 20-Min Checkup
                 <ArrowRight className="h-4 w-4 shrink-0" />
               </Button>
               <Button
-                href={BOOKING_URL}
+                href={WHATSAPP_HREF}
                 external
                 className="border-cta text-cta hover:bg-cta/10 inline-flex w-full cursor-pointer items-center justify-center rounded-full border bg-transparent px-10 py-3.5 text-base font-semibold transition-colors duration-150 ease-in sm:w-auto"
               >
-                Schedule Discovery Call
+                Message on WhatsApp
               </Button>
             </div>
           </div>

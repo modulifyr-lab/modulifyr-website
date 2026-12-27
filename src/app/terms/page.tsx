@@ -67,7 +67,7 @@ export default function TermsPage() {
       <section className="bg-brand-navy py-20 text-white">
         <div className="container-custom">
           <div className="max-w-3xl">
-            <span className="text-brand-teal mb-4 block text-xs font-bold tracking-widest uppercase">
+            <span className="text-cta mb-4 block text-xs font-bold tracking-widest uppercase">
               Legal
             </span>
             <h1 className="font-heading mb-4 text-4xl font-bold md:text-5xl">Terms of Service</h1>
@@ -92,7 +92,7 @@ export default function TermsPage() {
                     <a
                       key={i}
                       href={`#t${i}`}
-                      className="text-text-secondary border-l-2 border-transparent py-1.5 pl-3 text-sm transition-colors hover:border-[#2D738D] hover:text-[#2D738D]"
+                      className="text-text-secondary border-l-2 border-transparent py-1.5 pl-3 text-sm transition-colors hover:border-[#2D738D] hover:text-cta"
                     >
                       {s.title.replace(/^\d+\. /, "")}
                     </a>
@@ -127,19 +127,19 @@ export default function TermsPage() {
               <div className="mt-6 flex flex-wrap gap-4">
                 <Link
                   href="/privacy"
-                  className="text-brand-teal text-sm font-medium hover:underline"
+                  className="text-cta text-sm font-medium hover:underline"
                 >
                   Privacy Policy →
                 </Link>
                 <Link
                   href="/cookie-policy"
-                  className="text-brand-teal text-sm font-medium hover:underline"
+                  className="text-cta text-sm font-medium hover:underline"
                 >
                   Cookie Policy →
                 </Link>
                 <Link
                   href="/contact"
-                  className="text-brand-teal text-sm font-medium hover:underline"
+                  className="text-cta text-sm font-medium hover:underline"
                 >
                   Contact Us →
                 </Link>

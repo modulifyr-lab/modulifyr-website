@@ -117,15 +117,15 @@ export function ContactForm() {
               {/* Trust signals */}
               <div className="text-caption1 text-text-alt flex flex-wrap items-center gap-6 pt-2 font-semibold">
                 <span className="flex items-center gap-1.5">
-                  <Clock className="h-4 w-4 text-[#2D738D]" /> Response within 1 business day
+                  <Clock className="h-4 w-4 text-cta" /> Response within 1 business day
                 </span>
                 <span>•</span>
                 <span className="flex items-center gap-1.5">
-                  <DollarSign className="h-4 w-4 text-[#2D738D]" /> Transparent pricing
+                  <DollarSign className="h-4 w-4 text-cta" /> Transparent pricing
                 </span>
                 <span>•</span>
                 <span className="flex items-center gap-1.5">
-                  <CheckCircle2 className="h-4 w-4 text-[#2D738D]" /> No hidden cost
+                  <CheckCircle2 className="h-4 w-4 text-cta" /> No hidden cost
                 </span>
               </div>
 
@@ -135,7 +135,7 @@ export function ContactForm() {
                   external
                   className="cursor-pointer rounded-lg bg-[#2D738D] px-6 py-3 text-sm font-semibold text-white transition-colors duration-100 ease-in hover:bg-[#235b70]"
                 >
-                  Book a Free Discovery Call
+                  Book a Free 20-Min Checkup
                 </Button>
                 <Button
                   href="#contact-form"
@@ -160,7 +160,7 @@ export function ContactForm() {
 
               {submitted ? (
                 <div className="bg-bg-main border-border-main space-y-4 rounded-xl border p-8 text-center">
-                  <div className="mx-auto flex h-12 w-12 items-center justify-center rounded-full bg-[#2D738D]/10 text-[#2D738D]">
+                  <div className="mx-auto flex h-12 w-12 items-center justify-center rounded-full bg-[#2D738D]/10 text-cta">
                     <CheckCircle2 className="h-6 w-6" />
                   </div>
                   <h3 className="text-h5 text-foreground font-bold">Message Sent</h3>
@@ -170,7 +170,7 @@ export function ContactForm() {
                   <button
                     type="button"
                     onClick={() => setSubmitted(false)}
-                    className="text-caption1 font-bold text-[#2D738D] hover:underline"
+                    className="text-caption1 font-bold text-cta hover:underline"
                   >
                     Send another message
                   </button>
@@ -291,7 +291,7 @@ export function ContactForm() {
                       checked={form.termsAgreed}
                       onChange={handleChange}
                       required
-                      className="border-border-main rounded text-[#2D738D] focus:ring-[#2D738D]"
+                      className="border-border-main rounded text-cta focus:ring-[#2D738D]"
                     />
                     <label htmlFor="termsAgreed" className="text-caption2 text-text-alt">
                       By continuing, you agree to our Terms &amp; Policy
@@ -324,7 +324,7 @@ export function ContactForm() {
       <section className="bg-bg-alt/40 border-border-main border-b py-24 transition-colors duration-300">
         <div className="container-custom space-y-12">
           <div className="max-w-3xl space-y-3">
-            <span className="text-caption1 font-bold tracking-wider text-[#2D738D] uppercase">
+            <span className="text-caption1 font-bold tracking-wider text-cta uppercase">
               LOCATION &amp; COLLABORATION
             </span>
             <h2 className="text-h2 text-foreground font-bold">Our office &amp; global presence</h2>
@@ -336,7 +336,7 @@ export function ContactForm() {
 
           <div className="grid grid-cols-1 gap-8 md:grid-cols-2">
             <div className="bg-bg-main border-border-main space-y-4 rounded-2xl border p-8 shadow-sm">
-              <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#2D738D]/10 text-[#2D738D]">
+              <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#2D738D]/10 text-cta">
                 <MapPin className="h-5 w-5" />
               </div>
               <h3 className="text-h4 text-foreground font-bold">Birtamode HQ</h3>
@@ -348,14 +348,14 @@ export function ContactForm() {
                 href={GOOGLE_MAPS_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-caption1 inline-flex items-center gap-1.5 pt-2 font-bold text-[#2D738D] hover:underline"
+                className="text-caption1 inline-flex items-center gap-1.5 pt-2 font-bold text-cta hover:underline"
               >
                 Get directions <ArrowRight className="h-3.5 w-3.5" />
               </a>
             </div>
 
             <div className="bg-bg-main border-border-main space-y-4 rounded-2xl border p-8 shadow-sm">
-              <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#2D738D]/10 text-[#2D738D]">
+              <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#2D738D]/10 text-cta">
                 <Globe className="h-5 w-5" />
               </div>
               <h3 className="text-h4 text-foreground font-bold">Working globally</h3>
@@ -370,7 +370,7 @@ export function ContactForm() {
                 href={BOOKING_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-caption1 inline-flex items-center gap-1.5 font-bold text-[#2D738D] hover:underline"
+                className="text-caption1 inline-flex items-center gap-1.5 font-bold text-cta hover:underline"
               >
                 Book a discovery call <ArrowRight className="h-3.5 w-3.5" />
               </a>
@@ -393,7 +393,7 @@ export function ContactForm() {
 
             {/* Overlay Card */}
             {/* <div className="bg-bg-main/95 border-border-main absolute right-6 bottom-6 left-6 space-y-3 rounded-xl border p-6 shadow-xl backdrop-blur-md md:right-auto md:max-w-md">
-              <span className="text-caption2 block font-bold tracking-wider text-[#2D738D] uppercase">
+              <span className="text-caption2 block font-bold tracking-wider text-cta uppercase">
                 Modulifyr — Engineering systems that scale
               </span>
               <h3 className="text-body1 text-foreground font-bold">
@@ -408,7 +408,7 @@ export function ContactForm() {
                 href="https://www.google.com/maps/search/?api=1&query=Gauri+Tole+Birtamode-1+Jhapa+Nepal"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-caption1 inline-flex items-center gap-1.5 pt-1 font-bold text-[#2D738D] hover:underline"
+                className="text-caption1 inline-flex items-center gap-1.5 pt-1 font-bold text-cta hover:underline"
               >
                 View map &amp; directions <ArrowRight className="h-3.5 w-3.5" />
               </a>
@@ -431,25 +431,25 @@ export function ContactForm() {
           <div className="text-body2 text-text-alt flex flex-wrap justify-center gap-6 font-semibold">
             <a
               href={PHONE_HREF}
-              className="flex items-center gap-2 transition-colors hover:text-[#2D738D]"
+              className="flex items-center gap-2 transition-colors hover:text-cta"
             >
-              <Phone className="h-4 w-4 text-[#2D738D]" /> Call our team
+              <Phone className="h-4 w-4 text-cta" /> Call our team
             </a>
             <span>•</span>
             <a
               href={WHATSAPP_HREF}
               target="_blank"
               rel="noopener noreferrer"
-              className="flex items-center gap-2 transition-colors hover:text-[#2D738D]"
+              className="flex items-center gap-2 transition-colors hover:text-cta"
             >
-              <MessageSquare className="h-4 w-4 text-[#2D738D]" /> WhatsApp
+              <MessageSquare className="h-4 w-4 text-cta" /> WhatsApp
             </a>
             <span>•</span>
             <a
               href={`mailto:${CONTACT_EMAIL}`}
-              className="flex items-center gap-2 transition-colors hover:text-[#2D738D]"
+              className="flex items-center gap-2 transition-colors hover:text-cta"
             >
-              <Mail className="h-4 w-4 text-[#2D738D]" /> Email us
+              <Mail className="h-4 w-4 text-cta" /> Email us
             </a>
           </div>
 
@@ -459,7 +459,7 @@ export function ContactForm() {
               external
               className="cursor-pointer rounded-lg bg-[#2D738D] px-8 py-3.5 text-base font-semibold text-white transition-colors duration-100 ease-in hover:bg-[#235b70]"
             >
-              Book a Discovery Call
+              Book a Free 20-Min Checkup
             </Button>
             <Button
               href="#contact-form"

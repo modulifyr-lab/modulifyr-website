@@ -157,7 +157,7 @@ export function JobApplicationForm({ preselectedRole }: JobApplicationFormProps)
       <div className="bg-bg-light flex min-h-screen w-full flex-col items-center justify-center py-24">
         <div className="container-custom flex max-w-2xl flex-col items-center gap-8 text-center">
           <div className="bg-brand-teal/10 flex h-20 w-20 items-center justify-center rounded-full">
-            <CheckCircle2 className="text-brand-teal h-10 w-10" />
+            <CheckCircle2 className="text-cta h-10 w-10" />
           </div>
           <div>
             <h1 className="font-heading text-foreground mb-4 text-4xl font-bold">
@@ -193,7 +193,7 @@ export function JobApplicationForm({ preselectedRole }: JobApplicationFormProps)
                   type="button"
                   className={`cursor-pointer rounded-full border px-4 py-2 text-xs font-semibold transition-colors ${
                     form.role === role.title
-                      ? "border-[#2D738D] bg-[#2D738D]/10 text-[#2D738D]"
+                      ? "border-[#2D738D] bg-[#2D738D]/10 text-cta"
                       : "border-border-base bg-bg-main text-foreground hover:border-[#2D738D]"
                   }`}
                   onClick={() => setForm((prev) => ({ ...prev, role: role.title }))}
@@ -230,7 +230,7 @@ export function JobApplicationForm({ preselectedRole }: JobApplicationFormProps)
                   <div className="grid grid-cols-1 gap-5 md:grid-cols-2">
                     <div className="flex flex-col gap-2">
                       <label htmlFor="job-name" className="text-foreground text-sm font-semibold">
-                        Full Name <span className="text-[#2D738D]">*</span>
+                        Full Name <span className="text-cta">*</span>
                       </label>
                       <input
                         id="job-name"
@@ -245,7 +245,7 @@ export function JobApplicationForm({ preselectedRole }: JobApplicationFormProps)
                     </div>
                     <div className="flex flex-col gap-2">
                       <label htmlFor="job-email" className="text-foreground text-sm font-semibold">
-                        Email <span className="text-[#2D738D]">*</span>
+                        Email <span className="text-cta">*</span>
                       </label>
                       <input
                         id="job-email"
@@ -273,7 +273,7 @@ export function JobApplicationForm({ preselectedRole }: JobApplicationFormProps)
                     </div>
                     <div className="flex flex-col gap-2">
                       <label htmlFor="job-role" className="text-foreground text-sm font-semibold">
-                        Role Applying For <span className="text-[#2D738D]">*</span>
+                        Role Applying For <span className="text-cta">*</span>
                       </label>
                       <select
                         id="job-role"
@@ -314,7 +314,7 @@ export function JobApplicationForm({ preselectedRole }: JobApplicationFormProps)
                     {/* CV Field */}
                     <div className="flex flex-col gap-2">
                       <label htmlFor="job-cv" className="text-foreground text-sm font-semibold">
-                        CV / Resume <span className="text-[#2D738D]">*</span>
+                        CV / Resume <span className="text-cta">*</span>
                       </label>
                       <p className="text-text-muted mb-2 text-xs">PDF, DOC or DOCX, up to 3 MB.</p>
                       <input
@@ -327,7 +327,7 @@ export function JobApplicationForm({ preselectedRole }: JobApplicationFormProps)
                         className="border-border-base bg-bg-light text-text-primary focus:border-brand-teal focus:ring-brand-teal/10 cursor-pointer rounded-xl border px-4 py-2.5 text-sm transition-colors file:mr-4 file:cursor-pointer file:rounded-lg file:border-0 file:bg-[#2D738D] file:px-4 file:py-2 file:text-sm file:font-semibold file:text-white focus:ring-2 focus:outline-none"
                       />
                       {cvFile && (
-                        <p className="text-brand-teal flex items-center gap-1.5 text-xs font-medium">
+                        <p className="text-cta flex items-center gap-1.5 text-xs font-medium">
                           <FileText className="h-3.5 w-3.5" />
                           {cvFile.name} ({(cvFile.size / (1024 * 1024)).toFixed(2)} MB)
                         </p>
@@ -336,7 +336,7 @@ export function JobApplicationForm({ preselectedRole }: JobApplicationFormProps)
 
                     <div className="flex flex-col gap-2">
                       <label htmlFor="job-skills" className="text-foreground text-sm font-semibold">
-                        Key Skills <span className="text-[#2D738D]">*</span>
+                        Key Skills <span className="text-cta">*</span>
                       </label>
                       <input
                         id="job-skills"
@@ -400,7 +400,7 @@ export function JobApplicationForm({ preselectedRole }: JobApplicationFormProps)
                       className="text-foreground text-sm font-semibold"
                     >
                       Tell us about yourself and why you're applying{" "}
-                      <span className="text-[#2D738D]">*</span>
+                      <span className="text-cta">*</span>
                     </label>
                     <p className="text-text-muted mb-2 text-xs">
                       What draws you to this division and role? What have you built or done that's
@@ -487,7 +487,7 @@ export function JobApplicationForm({ preselectedRole }: JobApplicationFormProps)
                     "Be here before it's obvious",
                   ].map((item) => (
                     <div key={item} className="flex items-center gap-3">
-                      <CheckCircle2 className="text-brand-teal h-4 w-4 shrink-0" />
+                      <CheckCircle2 className="text-cta h-4 w-4 shrink-0" />
                       <span className="text-text-muted text-sm">{item}</span>
                     </div>
                   ))}
@@ -527,7 +527,7 @@ export function JobApplicationForm({ preselectedRole }: JobApplicationFormProps)
                   Email us at{" "}
                   <a
                     href="mailto:contact@modulifyr.com"
-                    className="text-brand-teal font-medium hover:underline"
+                    className="text-cta font-medium hover:underline"
                   >
                     contact@modulifyr.com
                   </a>

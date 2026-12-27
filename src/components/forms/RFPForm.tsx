@@ -220,7 +220,7 @@ export function RFPForm() {
           <div className="container-custom">
             <div className="mx-auto flex max-w-2xl flex-col items-center gap-8 text-center">
               <div className="bg-brand-teal/10 flex h-20 w-20 items-center justify-center rounded-full">
-                <CheckCircle2 className="text-brand-teal h-10 w-10" />
+                <CheckCircle2 className="text-cta h-10 w-10" />
               </div>
               <div>
                 <h1 className="font-heading text-foreground mb-4 text-4xl font-bold">
@@ -272,10 +272,10 @@ export function RFPForm() {
             <Reveal variant="fade-up" delay={250}>
               <div className="text-text-muted mt-8 flex items-center gap-6 text-sm">
                 <span className="flex items-center gap-2">
-                  <ShieldCheck className="text-brand-teal h-4 w-4" /> NDA available
+                  <ShieldCheck className="text-cta h-4 w-4" /> NDA available
                 </span>
                 <span className="flex items-center gap-2">
-                  <Globe className="text-brand-teal h-4 w-4" /> Response within 1 business day
+                  <Globe className="text-cta h-4 w-4" /> Response within 1 business day
                 </span>
               </div>
             </Reveal>
@@ -314,7 +314,7 @@ export function RFPForm() {
                     <div className="grid grid-cols-1 gap-5 md:grid-cols-2">
                       <div className="flex flex-col gap-2">
                         <label htmlFor="rfp-name" className="text-foreground text-sm font-semibold">
-                          Full Name <span className="text-[#2D738D]">*</span>
+                          Full Name <span className="text-cta">*</span>
                         </label>
                         <input
                           id="rfp-name"
@@ -331,7 +331,7 @@ export function RFPForm() {
                           htmlFor="rfp-company"
                           className="text-foreground text-sm font-semibold"
                         >
-                          Company / Organization <span className="text-[#2D738D]">*</span>
+                          Company / Organization <span className="text-cta">*</span>
                         </label>
                         <input
                           id="rfp-company"
@@ -348,7 +348,7 @@ export function RFPForm() {
                           htmlFor="rfp-email"
                           className="text-foreground text-sm font-semibold"
                         >
-                          Work Email <span className="text-[#2D738D]">*</span>
+                          Work Email <span className="text-cta">*</span>
                         </label>
                         <input
                           id="rfp-email"
@@ -392,7 +392,7 @@ export function RFPForm() {
                           htmlFor="rfp-industry"
                           className="text-foreground text-sm font-semibold"
                         >
-                          Industry <span className="text-[#2D738D]">*</span>
+                          Industry <span className="text-cta">*</span>
                         </label>
                         <select
                           id="rfp-industry"
@@ -418,7 +418,7 @@ export function RFPForm() {
                           htmlFor="rfp-project-type"
                           className="text-foreground text-sm font-semibold"
                         >
-                          Package / Project Type <span className="text-[#2D738D]">*</span>
+                          Package / Project Type <span className="text-cta">*</span>
                         </label>
                         <select
                           id="rfp-project-type"
@@ -446,7 +446,7 @@ export function RFPForm() {
                         <div className="flex items-center justify-between">
                           <label className="text-foreground text-sm font-semibold">
                             Budget Range ({REGIONS[activeRegion].currency}){" "}
-                            <span className="text-[#2D738D]">*</span>
+                            <span className="text-cta">*</span>
                           </label>
                         </div>
                         <div className="grid grid-cols-1 gap-2 sm:grid-cols-2 md:grid-cols-3">
@@ -457,7 +457,7 @@ export function RFPForm() {
                               onClick={() => setSelectedTierIndex(idx)}
                               className={`cursor-pointer rounded-xl border px-3 py-3 text-left text-xs font-semibold transition-all ${
                                 selectedTierIndex === idx
-                                  ? "border-[#2D738D] bg-[#2D738D]/5 text-[#2D738D]"
+                                  ? "border-[#2D738D] bg-[#2D738D]/5 text-cta"
                                   : "border-border-base bg-bg-light text-text-secondary hover:border-brand-navy"
                               }`}
                             >
@@ -479,7 +479,7 @@ export function RFPForm() {
                         htmlFor="rfp-message"
                         className="text-foreground text-sm font-semibold"
                       >
-                        Describe your project <span className="text-[#2D738D]">*</span>
+                        Describe your project <span className="text-cta">*</span>
                       </label>
                       <p className="text-text-muted mb-2 text-xs">
                         Include current systems, key workflows, pain points, and what success looks
@@ -543,7 +543,7 @@ export function RFPForm() {
                   </Button>
                   <p className="text-text-muted mt-4 text-center text-xs">
                     By submitting, you agree to our{" "}
-                    <Link href="/privacy" className="text-brand-teal hover:underline">
+                    <Link href="/privacy" className="text-cta hover:underline">
                       Privacy Policy
                     </Link>
                     . We respond within 1 business day.
@@ -576,7 +576,7 @@ export function RFPForm() {
                       },
                     ].map((item) => (
                       <div key={item.step} className="flex gap-4">
-                        <span className="font-heading text-lg font-bold text-[#2D738D]">
+                        <span className="font-heading text-lg font-bold text-cta">
                           {item.step}
                         </span>
                         <div>
@@ -615,7 +615,7 @@ export function RFPForm() {
                         className="border-border-base flex items-center justify-between border-b py-2 last:border-0"
                       >
                         <span className="text-text-secondary text-xs">{pkg.name}</span>
-                        <span className="text-xs font-bold text-[#2D738D]">{pkg.price}</span>
+                        <span className="text-xs font-bold text-cta">{pkg.price}</span>
                       </div>
                     ))}
                   </div>
@@ -631,7 +631,7 @@ export function RFPForm() {
                     Prefer to talk first?
                   </h3>
                   <p className="text-text-secondary mb-6 text-sm leading-relaxed">
-                    Book a free 15-minute discovery call directly with our lead architect.
+                    Book a free 20-minute checkup call directly with our lead architect.
                   </p>
                   <Button
                     href={BOOKING_URL}
@@ -639,14 +639,14 @@ export function RFPForm() {
                     variant="outline"
                     className="w-full justify-center"
                   >
-                    Book Discovery Call
+                    Book a Free 20-Min Checkup
                   </Button>
                 </div>
               </Reveal>
 
               <Reveal variant="fade-scale" delay={300}>
                 <div className="bg-brand-teal/5 border-brand-teal/20 flex items-start gap-3 rounded-2xl border p-5">
-                  <ShieldCheck className="text-brand-teal mt-0.5 h-5 w-5 shrink-0" />
+                  <ShieldCheck className="text-cta mt-0.5 h-5 w-5 shrink-0" />
                   <p className="text-text-secondary text-xs leading-relaxed">
                     <strong className="text-foreground">NDA Available.</strong> All information
                     shared is treated confidentially. We can sign an NDA before any technical

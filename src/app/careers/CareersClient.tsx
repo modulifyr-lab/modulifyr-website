@@ -97,7 +97,7 @@ export default function CareersClient() {
       <section className="bg-bg-alt/40 border-border-main border-b py-24 transition-colors duration-300">
         <div className="container-custom space-y-12">
           <div className="mx-auto max-w-3xl space-y-3 text-center">
-            <span className="text-caption1 font-bold tracking-wider text-[#2D738D] uppercase">
+            <span className="text-caption1 font-bold tracking-wider text-cta uppercase">
               BEFORE YOU APPLY
             </span>
             <h2 className="text-h2 text-foreground font-bold">
@@ -111,7 +111,7 @@ export default function CareersClient() {
           {/* 3 Card Row */}
           <div className="grid grid-cols-1 gap-8 md:grid-cols-3">
             <div className="bg-bg-main border-border-main space-y-4 rounded-2xl border p-8 shadow-sm">
-              <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#2D738D]/10 text-[#2D738D]">
+              <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#2D738D]/10 text-cta">
                 <CheckCircle2 className="h-5 w-5" />
               </div>
               <h3 className="text-h5 text-foreground font-bold">What this actually is</h3>
@@ -122,7 +122,7 @@ export default function CareersClient() {
             </div>
 
             <div className="bg-bg-main border-border-main space-y-4 rounded-2xl border p-8 shadow-sm">
-              <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#2D738D]/10 text-[#2D738D]">
+              <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#2D738D]/10 text-cta">
                 <Users className="h-5 w-5" />
               </div>
               <h3 className="text-h5 text-foreground font-bold">Who This Is For</h3>
@@ -133,7 +133,7 @@ export default function CareersClient() {
             </div>
 
             <div className="bg-bg-main border-border-main space-y-4 rounded-2xl border p-8 shadow-sm">
-              <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#2D738D]/10 text-[#2D738D]">
+              <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#2D738D]/10 text-cta">
                 <Sparkles className="h-5 w-5" />
               </div>
               <h3 className="text-h5 text-foreground font-bold">Your Role</h3>
@@ -147,7 +147,7 @@ export default function CareersClient() {
           {/* 2 Wider Cards */}
           <div className="grid grid-cols-1 gap-8 md:grid-cols-2">
             <div className="bg-bg-main border-border-main space-y-3 rounded-2xl border p-8 shadow-sm">
-              <div className="flex items-center gap-2 text-[#2D738D]">
+              <div className="flex items-center gap-2 text-cta">
                 <Clock className="h-5 w-5" />
                 <h3 className="text-h5 text-foreground font-bold">Time Commitment</h3>
               </div>
@@ -158,7 +158,7 @@ export default function CareersClient() {
             </div>
 
             <div className="bg-bg-main border-border-main space-y-3 rounded-2xl border p-8 shadow-sm">
-              <div className="flex items-center gap-2 text-[#2D738D]">
+              <div className="flex items-center gap-2 text-cta">
                 <Sparkles className="h-5 w-5" />
                 <h3 className="text-h5 text-foreground font-bold">What to Expect</h3>
               </div>
@@ -176,12 +176,12 @@ export default function CareersClient() {
       <section id="open-positions" className="bg-bg-main py-24 transition-colors duration-300">
         <div className="container-custom max-w-4xl space-y-10">
           <div className="mx-auto max-w-3xl space-y-3 text-center">
-            <span className="text-caption1 font-bold tracking-wider text-[#2D738D] uppercase">
+            <span className="text-caption1 font-bold tracking-wider text-cta uppercase">
               CAREERS
             </span>
             <div className="flex items-center justify-center gap-3">
               <h2 className="text-h2 text-foreground font-bold">Open Positions</h2>
-              <span className="rounded-full border border-[#2D738D]/20 bg-[#2D738D]/10 px-3 py-1 text-sm font-bold text-[#2D738D]">
+              <span className="rounded-full border border-[#2D738D]/20 bg-[#2D738D]/10 px-3 py-1 text-sm font-bold text-cta">
                 {totalOpenCount} {totalOpenCount === 1 ? "job open" : "jobs open"}
               </span>
             </div>
@@ -191,7 +191,7 @@ export default function CareersClient() {
             </p>
 
             {/* Note Flag */}
-            <div className="text-caption1 mt-2 inline-flex items-center gap-2 rounded-full border border-[#2D738D]/20 bg-[#2D738D]/10 px-4 py-2 font-semibold text-[#2D738D]">
+            <div className="text-caption1 mt-2 inline-flex items-center gap-2 rounded-full border border-[#2D738D]/20 bg-[#2D738D]/10 px-4 py-2 font-semibold text-cta">
               <AlertCircle className="h-4 w-4" />
               Contract roles paid 20% of the revenue generated
             </div>
@@ -230,7 +230,7 @@ export default function CareersClient() {
                       className="flex w-full cursor-pointer items-center justify-between p-6 text-left focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#2D738D]"
                     >
                       <div className="flex items-center gap-4">
-                        <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#2D738D]/10 text-[#2D738D]">
+                        <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#2D738D]/10 text-cta">
                           <Icon className="h-5 w-5" />
                         </div>
                         <div>
@@ -238,7 +238,7 @@ export default function CareersClient() {
                             <h3 className="text-h5 text-foreground font-bold">
                               {group.department.label}
                             </h3>
-                            <span className="bg-bg-main border-border-main rounded-full border px-2.5 py-0.5 text-xs font-semibold text-[#2D738D]">
+                            <span className="bg-bg-main border-border-main rounded-full border px-2.5 py-0.5 text-xs font-semibold text-cta">
                               {openCount} {openCount === 1 ? "open position" : "open positions"}
                             </span>
                           </div>
@@ -246,7 +246,7 @@ export default function CareersClient() {
                       </div>
                       <div className="bg-bg-main border-border-main flex h-8 w-8 shrink-0 items-center justify-center rounded-full border">
                         <span
-                          className={`font-extrabold text-[#2D738D] transition-transform duration-300 ${isExpanded ? "rotate-180" : ""}`}
+                          className={`font-extrabold text-cta transition-transform duration-300 ${isExpanded ? "rotate-180" : ""}`}
                         >
                           ↓
                         </span>
@@ -278,7 +278,7 @@ export default function CareersClient() {
                             <a
                               href="#application-form"
                               onClick={() => setSelectedRole(role.title)}
-                              className="text-xs font-bold whitespace-nowrap text-[#2D738D] hover:underline"
+                              className="text-xs font-bold whitespace-nowrap text-cta hover:underline"
                             >
                               Apply Now →
                             </a>
