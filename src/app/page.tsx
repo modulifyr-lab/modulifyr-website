@@ -1,12 +1,9 @@
 import {
   HeroSection,
-  LogoMarquee,
   WhyModulifyrSection,
   ServicesSection,
   ProcessSection,
-  IntegrationsShowcase,
   FeaturedCaseStudy,
-  BlogAndCaseStudiesSection,
   WhoBuildsThisSection,
   CtaSection,
 } from "@/components/sections/LandingPage";
@@ -28,34 +25,22 @@ export default function Home() {
       {/* 1. Hero Section */}
       <HeroSection />
 
-      {/* 2. Continuous Capability Strip */}
-      <LogoMarquee />
-
-      {/* 3. Why Modulifyr */}
-      <WhyModulifyrSection />
-
-      {/* 4. Interactive Services & Micro-Demos */}
+      {/* 2. Demo Sites */}
+      <FeaturedCaseStudy />
+      {/* 3. Interactive Services & Micro-Demos */}
       <ServicesSection />
 
+      {/* 4. Why Modulifyr */}
+      <WhyModulifyrSection />
+
       {/* 5. 5-Phase Engineering Process */}
-      <ProcessSection />
-
-      {/* 6. Nepal & Global Integrations */}
-      <IntegrationsShowcase />
-
-      {/* 7. Demo Sites */}
-      <FeaturedCaseStudy />
-
-      {/* 8. Insights, Standards & Guides */}
-      <BlogAndCaseStudiesSection />
-
-      {/* 9. Who builds this */}
+      <ProcessSection />      {/* 6. Who builds this */}
       <WhoBuildsThisSection />
 
-      {/* 10. FAQ Accordion */}
+      {/* 7. FAQ Accordion */}
       <FaqAccordion />
 
-      {/* 11. Final Conversion Banner */}
+      {/* 8. Final Conversion Banner */}
       <CtaSection />
     </div>
   );

@@ -39,7 +39,7 @@ export const metadata: Metadata = {
 const standards = [
   {
     icon: Code2,
-    color: "text-[#2D738D]",
+    color: "text-cta",
     bg: "bg-[#2D738D]/10",
     title: "Code Quality",
     items: [
@@ -53,7 +53,7 @@ const standards = [
   },
   {
     icon: GitBranch,
-    color: "text-brand-teal",
+    color: "text-cta",
     bg: "bg-brand-teal/10",
     title: "Version Control & CI/CD",
     items: [
@@ -67,7 +67,7 @@ const standards = [
   },
   {
     icon: ShieldCheck,
-    color: "text-[#2D738D]",
+    color: "text-cta",
     bg: "bg-[#2D738D]/10",
     title: "Security Standards",
     items: [
@@ -81,7 +81,7 @@ const standards = [
   },
   {
     icon: FileText,
-    color: "text-brand-teal",
+    color: "text-cta",
     bg: "bg-brand-teal/10",
     title: "Documentation Standards",
     items: [
@@ -95,7 +95,7 @@ const standards = [
   },
   {
     icon: TestTube2,
-    color: "text-[#2D738D]",
+    color: "text-cta",
     bg: "bg-[#2D738D]/10",
     title: "Testing Protocol",
     items: [
@@ -109,7 +109,7 @@ const standards = [
   },
   {
     icon: Server,
-    color: "text-brand-teal",
+    color: "text-cta",
     bg: "bg-brand-teal/10",
     title: "Infrastructure Standards",
     items: [
@@ -139,7 +139,7 @@ export default function TechnicalStandardsPage() {
       <section className="bg-brand-navy py-24 text-white">
         <div className="container-custom">
           <div className="max-w-4xl">
-            <span className="text-brand-teal mb-4 block text-xs font-bold tracking-widest uppercase">
+            <span className="text-cta mb-4 block text-xs font-bold tracking-widest uppercase">
               Engineering Standards
             </span>
             <h1 className="font-heading mb-8 text-4xl leading-tight font-bold md:text-6xl">
@@ -204,7 +204,7 @@ export default function TechnicalStandardsPage() {
                       key={j}
                       className="text-text-secondary flex items-start gap-3 text-sm leading-relaxed"
                     >
-                      <CheckCircle2 className="text-brand-teal mt-0.5 h-4 w-4 shrink-0" />
+                      <CheckCircle2 className="text-cta mt-0.5 h-4 w-4 shrink-0" />
                       {item}
                     </li>
                   ))}
@@ -239,7 +239,7 @@ export default function TechnicalStandardsPage() {
                 className={`border-border-base grid grid-cols-3 items-center border-b px-8 py-5 ${i % 2 === 1 ? "bg-bg-light" : ""}`}
               >
                 <span className="text-foreground text-sm font-medium">{row.metric}</span>
-                <span className="text-[#2D738D] font-heading text-center font-bold">
+                <span className="text-cta font-heading text-center font-bold">
                   {row.target}
                 </span>
                 <span className="text-text-muted text-right text-xs">{row.tool}</span>
@@ -285,7 +285,7 @@ export default function TechnicalStandardsPage() {
                     className="bg-bg-secondary border-border-base flex gap-4 rounded-2xl border p-5"
                   >
                     <div className="bg-[#2D738D]/10 mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-lg">
-                      <span className="text-[#2D738D] text-xs font-bold">
+                      <span className="text-cta text-xs font-bold">
                         {String(i + 1).padStart(2, "0")}
                       </span>
                     </div>
@@ -356,7 +356,7 @@ export default function TechnicalStandardsPage() {
             <h2 className="font-heading mb-2 text-3xl font-bold">
               See These Standards in Practice
             </h2>
-            <p className="text-white/80">
+            <p className="text-white">
               Request an anonymized code sample or schedule an architecture walkthrough.
             </p>
           </div>

@@ -20,7 +20,7 @@ const industries = [
   {
     icon: GraduationCap,
     name: "Education",
-    color: "text-[#2D738D]",
+    color: "text-cta",
     bg: "bg-[#2D738D]/10",
     tagline: "Schools, colleges, and training institutes",
     desc: "Replace slow brochure sites and scattered admission spreadsheets with a fast Launch Kit web presence and automated inquiry routing straight to your admissions team.",
@@ -35,7 +35,7 @@ const industries = [
   {
     icon: ShoppingCart,
     name: "Commerce & Wholesale",
-    color: "text-brand-teal",
+    color: "text-cta",
     bg: "bg-brand-teal/10",
     tagline: "Distributors, suppliers, and B2B sellers",
     desc: "Turn wholesale inquiries into tracked orders faster. Pair a credible catalog website with automated lead capture, eSewa/Khalti/Fonepay payment webhooks, and sheet/CRM updates.",
@@ -50,7 +50,7 @@ const industries = [
   {
     icon: Heart,
     name: "Healthcare & Clinics",
-    color: "text-[#2D738D]",
+    color: "text-cta",
     bg: "bg-[#2D738D]/10",
     tagline: "Clinics, dental practices, and diagnostic centers",
     desc: "Make it effortless for patients in Nepal to find your services, check timings, and book appointments online while keeping front-desk follow-ups automated.",
@@ -65,7 +65,7 @@ const industries = [
   {
     icon: Cpu,
     name: "IT & Startups",
-    color: "text-brand-teal",
+    color: "text-cta",
     bg: "bg-brand-teal/10",
     tagline: "Product teams, SaaS builders, and tech agencies",
     desc: "Scope your system cleanly before writing production code, launch fast product marketing sites, and automate operational n8n pipelines.",
@@ -80,7 +80,7 @@ const industries = [
   {
     icon: Store,
     name: "Retail & Hospitality",
-    color: "text-[#2D738D]",
+    color: "text-cta",
     bg: "bg-[#2D738D]/10",
     tagline: "Local stores, cafes, hotels, and multi-outlet brands",
     desc: "Stand out on local search and social links with a fast site built to drive visits, bookings, and direct inquiries—backed by automated order and booking notifications.",
@@ -95,7 +95,7 @@ const industries = [
   {
     icon: Briefcase,
     name: "Professional Services",
-    color: "text-brand-teal",
+    color: "text-cta",
     bg: "bg-brand-teal/10",
     tagline: "Law firms, accounting practices, and consultancies",
     desc: "Win high-trust clients with a clean, authoritative website and automate consultation booking, intake forms, and client record creation without admin bottlenecks.",

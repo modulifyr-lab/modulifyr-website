@@ -103,11 +103,11 @@ export default async function ResourceArticlePage({ params }: Props) {
         <div className="container-custom max-w-4xl">
           <Link
             href="/resources"
-            className="text-text-muted hover:text-brand-teal mb-8 flex items-center gap-2 text-sm font-medium transition-colors"
+            className="text-text-muted hover:text-cta mb-8 flex items-center gap-2 text-sm font-medium transition-colors"
           >
             <ArrowLeft className="h-4 w-4" /> Back to Resources
           </Link>
-          <span className="bg-brand-teal/20 text-brand-teal mb-6 inline-block rounded-full px-3 py-1 text-xs font-bold">
+          <span className="bg-brand-teal/20 text-cta mb-6 inline-block rounded-full px-3 py-1 text-xs font-bold">
             {resource.type}
           </span>
           <h1 className="font-heading mb-6 text-3xl leading-tight font-bold md:text-5xl">
@@ -176,7 +176,7 @@ export default async function ResourceArticlePage({ params }: Props) {
                       <Link
                         key={r.slug}
                         href={`/resources/${r.slug}`}
-                        className="text-text-secondary hover:text-[#2D738D] flex items-center gap-2 text-sm transition-colors"
+                        className="text-text-secondary hover:text-cta flex items-center gap-2 text-sm transition-colors"
                       >
                         <ArrowRight className="h-3 w-3 shrink-0" />
                         {r.title}

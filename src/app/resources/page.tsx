@@ -28,9 +28,9 @@ export const metadata: Metadata = {
 };
 
 const iconMap: Record<string, React.ReactNode> = {
-  layers: <Layers className="text-[#2D738D] h-6 w-6" />,
+  layers: <Layers className="text-cta h-6 w-6" />,
   book: <BookOpen className="text-brand-gold h-6 w-6" />,
-  filebox: <FileBox className="text-foreground dark:text-brand-teal h-6 w-6" />,
+  filebox: <FileBox className="text-foreground dark:text-cta h-6 w-6" />,
 };
 
 export default function ResourcesPage() {
@@ -40,7 +40,7 @@ export default function ResourcesPage() {
         <div className="container-custom">
           <div className="max-w-3xl">
             <h1 className="font-heading text-foreground mb-6 text-4xl font-bold md:text-6xl">
-              Engineering <span className="text-[#2D738D]">Knowledge</span> Base
+              Engineering <span className="text-cta">Knowledge</span> Base
             </h1>
             <p className="text-text-alt text-xl leading-relaxed">
               Practical guides, technical playbooks, and architectural notes from our founder-led
@@ -66,7 +66,7 @@ export default function ResourcesPage() {
                     {res.type}
                   </span>
                 </div>
-                <CardTitle className="text-foreground group-hover:text-[#2D738D] mb-4 text-2xl transition-colors">
+                <CardTitle className="text-foreground group-hover:text-cta mb-4 text-2xl transition-colors">
                   {res.title}
                 </CardTitle>
                 <p className="text-text-alt mb-8 leading-relaxed">{res.description}</p>
@@ -77,7 +77,7 @@ export default function ResourcesPage() {
                       <Button
                         variant="ghost"
                         size="sm"
-                        className="text-[#2D738D] hover:text-[#2D738D]/80 flex h-auto items-center gap-2 p-0 hover:bg-transparent hover:underline"
+                        className="text-cta hover:text-cta/80 flex h-auto items-center gap-2 p-0 hover:bg-transparent hover:underline"
                       >
                         Download <Download className="h-4 w-4" />
                       </Button>
@@ -87,7 +87,7 @@ export default function ResourcesPage() {
                       <Button
                         variant="ghost"
                         size="sm"
-                        className="text-[#2D738D] hover:text-[#2D738D]/80 h-auto p-0 hover:bg-transparent hover:underline"
+                        className="text-cta hover:text-cta/80 h-auto p-0 hover:bg-transparent hover:underline"
                       >
                         Read More <ArrowRight className="ml-2 h-4 w-4" />
                       </Button>

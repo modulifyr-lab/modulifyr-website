@@ -185,7 +185,7 @@ export default function StrategySprintPage() {
               <Reveal key={i} variant="fade-scale" delay={i * 100}>
                 <div className="flex h-full gap-4">
                   <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#2D738D]/10">
-                    <item.icon className="h-5 w-5 text-[#2D738D]" />
+                    <item.icon className="h-5 w-5 text-cta" />
                   </div>
                   <div>
                     <h3 className="text-foreground mb-1 text-sm font-bold">{item.label}</h3>
@@ -295,7 +295,7 @@ export default function StrategySprintPage() {
                     <ul className="space-y-2">
                       {tier.included.map((d, j) => (
                         <li key={j} className="text-text-secondary flex items-start gap-2 text-sm">
-                          <CheckCircle2 className="text-brand-teal mt-0.5 h-4 w-4 shrink-0" />
+                          <CheckCircle2 className="text-cta mt-0.5 h-4 w-4 shrink-0" />
                           {d}
                         </li>
                       ))}
@@ -345,17 +345,17 @@ export default function StrategySprintPage() {
           <Reveal variant="fade-scale">
             <div className="border-border-base bg-bg-alt max-w-3xl rounded-2xl border p-8">
               <div className="mb-4 flex items-start gap-3">
-                <AlertCircle className="mt-0.5 h-5 w-5 shrink-0 text-[#2D738D]" />
+                <AlertCircle className="mt-0.5 h-5 w-5 shrink-0 text-cta" />
                 <h3 className="text-foreground font-bold">How the 30-day credit works</h3>
               </div>
               <ul className="text-text-secondary space-y-2 text-sm">
                 <li className="flex items-start gap-2">
-                  <ChevronRight className="mt-0.5 h-4 w-4 shrink-0 text-[#2D738D]" />
+                  <ChevronRight className="mt-0.5 h-4 w-4 shrink-0 text-cta" />
                   100% of your Strategy Sprint fee is deducted from your Launch Kit, Automation
                   Layer, or custom build invoice if you start within 30 days
                 </li>
                 <li className="flex items-start gap-2">
-                  <ChevronRight className="mt-0.5 h-4 w-4 shrink-0 text-[#2D738D]" />
+                  <ChevronRight className="mt-0.5 h-4 w-4 shrink-0 text-cta" />
                   If you decide to pause or hire another vendor, you keep 100% of the written
                   tool audit and roadmap documents
                 </li>

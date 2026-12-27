@@ -122,7 +122,7 @@ export function HeaderSearchModal({ open, items, onClose }: HeaderSearchModalPro
             onKeyDown={handleInputKeyDown}
             placeholder="Search blog articles, architecture guides, and whitepapers..."
             aria-label="Search blog posts and resources"
-            className="text-on-background placeholder:text-on-surface-variant/70 w-full bg-transparent text-sm outline-none sm:text-base"
+            className="text-on-background placeholder:text-on-surface-variant w-full bg-transparent text-sm outline-none sm:text-base"
           />
           {query && (
             <button

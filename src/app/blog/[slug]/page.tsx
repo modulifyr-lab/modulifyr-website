@@ -12,12 +12,12 @@ export const dynamicParams = true;
 type Props = { params: Promise<{ slug: string }> };
 
 const categoryColors: Record<string, string> = {
-  Architecture: "bg-[#2D738D]/10 text-[#2D738D]",
+  Architecture: "bg-[#2D738D]/10 text-cta",
   Engineering: "bg-bg-alt text-foreground",
-  Backend: "bg-[#2D738D]/10 text-[#2D738D]",
+  Backend: "bg-[#2D738D]/10 text-cta",
   Frontend: "bg-bg-alt text-foreground",
-  DevOps: "bg-[#2D738D]/10 text-[#2D738D]",
-  Strategy: "bg-[#2D738D]/10 text-[#2D738D]",
+  DevOps: "bg-[#2D738D]/10 text-cta",
+  Strategy: "bg-[#2D738D]/10 text-cta",
 };
 
 export async function generateStaticParams() {
@@ -101,7 +101,7 @@ export default async function BlogPostPage({ params }: Props) {
         <div className="container-custom max-w-4xl">
           <Link
             href="/blog"
-            className="text-text-alt hover:text-[#2D738D] mb-8 flex items-center gap-2 text-sm font-medium transition-colors"
+            className="text-text-alt hover:text-cta mb-8 flex items-center gap-2 text-sm font-medium transition-colors"
           >
             <ArrowLeft className="h-4 w-4" /> Back to Blog
           </Link>
@@ -117,13 +117,13 @@ export default async function BlogPostPage({ params }: Props) {
           </h1>
           <div className="text-text-alt flex items-center gap-4 text-caption1">
             <span className="flex items-center gap-1.5">
-              <Clock className="h-4 w-4 text-[#2D738D]" /> {notionPost.readTime}
+              <Clock className="h-4 w-4 text-cta" /> {notionPost.readTime}
             </span>
             <span>·</span>
             <time dateTime={notionPost.dateISO}>{notionPost.date}</time>
             <span>·</span>
             <span className="flex items-center gap-1.5">
-              <User className="h-4 w-4 text-[#2D738D]" /> Modulifyr Engineering Team
+              <User className="h-4 w-4 text-cta" /> Modulifyr Engineering Team
             </span>
           </div>
         </div>
@@ -142,7 +142,7 @@ export default async function BlogPostPage({ params }: Props) {
                 <NotionContent html={notionPost.contentHtml} />
 
                 <div className="border-border-main/60 mt-12 flex items-center gap-4 border-t pt-8">
-                  <div className="bg-[#2D738D]/10 text-[#2D738D] flex h-10 w-10 items-center justify-center rounded-full">
+                  <div className="bg-[#2D738D]/10 text-cta flex h-10 w-10 items-center justify-center rounded-full">
                     <User className="h-5 w-5" />
                   </div>
                   <div>
@@ -157,7 +157,7 @@ export default async function BlogPostPage({ params }: Props) {
               <div className="mt-8">
                 <Link
                   href="/blog"
-                  className="group border-border-main hover:border-[#2D738D] text-text-alt hover:text-[#2D738D] inline-flex items-center gap-2 rounded-xl border bg-bg-main p-4 text-sm font-medium transition-colors"
+                  className="group border-border-main hover:border-[#2D738D] text-text-alt hover:text-cta inline-flex items-center gap-2 rounded-xl border bg-bg-main p-4 text-sm font-medium transition-colors"
                 >
                   <ArrowLeft className="h-4 w-4" /> Back to all articles
                 </Link>
@@ -187,7 +187,7 @@ export default async function BlogPostPage({ params }: Props) {
                       <Link
                         key={p.slug}
                         href={`/blog/${p.slug}`}
-                        className="text-text-alt hover:text-[#2D738D] block text-sm leading-snug transition-colors"
+                        className="text-text-alt hover:text-cta block text-sm leading-snug transition-colors"
                       >
                         {p.title}
                       </Link>

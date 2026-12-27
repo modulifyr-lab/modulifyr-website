@@ -119,7 +119,7 @@ export default function ProcessClient() {
                     </div>
                   </Reveal>
                   <Reveal variant="fade-up" delay={idx * 100 + 50}>
-                    <div className="text-brand-teal mt-2 flex items-center gap-2 text-sm font-semibold tracking-widest uppercase">
+                    <div className="text-cta mt-2 flex items-center gap-2 text-sm font-semibold tracking-widest uppercase">
                       <Clock className="h-4 w-4" /> {step.duration}
                     </div>
                   </Reveal>
@@ -153,7 +153,7 @@ export default function ProcessClient() {
                                 key={i}
                                 className="text-text-secondary flex items-center gap-3 text-sm"
                               >
-                                <FileText className="h-4 w-4 text-[#2D738D]" /> {item}
+                                <FileText className="h-4 w-4 text-cta" /> {item}
                               </li>
                             ))}
                           </ul>
@@ -224,7 +224,7 @@ export default function ProcessClient() {
                     "100% ownership—build with Modulifyr or any engineering team",
                   ].map((item, i) => (
                     <div key={i} className="flex items-center gap-4">
-                      <CheckCircle2 className="text-brand-teal h-5 w-5 shrink-0" />
+                      <CheckCircle2 className="text-cta h-5 w-5 shrink-0" />
                       <span className="text-text-muted">{item}</span>
                     </div>
                   ))}
@@ -253,7 +253,7 @@ export default function ProcessClient() {
             <Reveal variant="fade-scale" delay={200}>
               <div className="flex flex-wrap justify-center gap-4">
                 <Button href={BOOKING_URL} external size="lg" className="flex items-center gap-2">
-                  <Calendar className="h-5 w-5" /> Schedule Discovery Call
+                  <Calendar className="h-5 w-5" /> Book a Free 20-Min Checkup
                 </Button>
                 <Button href="/request-proposal" variant="outline" size="lg">
                   Send Project RFP

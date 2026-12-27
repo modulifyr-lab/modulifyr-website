@@ -114,7 +114,7 @@ export default function CookiePolicyPage() {
       <section className="bg-brand-navy py-20 text-white">
         <div className="container-custom">
           <div className="max-w-3xl">
-            <span className="text-brand-teal mb-4 block text-xs font-bold tracking-widest uppercase">
+            <span className="text-cta mb-4 block text-xs font-bold tracking-widest uppercase">
               Legal
             </span>
             <h1 className="font-heading mb-4 text-4xl font-bold md:text-5xl">Cookie Policy</h1>
@@ -140,7 +140,7 @@ export default function CookiePolicyPage() {
                     <a
                       key={i}
                       href={`#s${i}`}
-                      className="text-text-secondary hover:text-[#2D738D] hover:border-[#2D738D] border-l-2 border-transparent py-1.5 pl-3 text-sm transition-colors"
+                      className="text-text-secondary hover:text-cta hover:border-[#2D738D] border-l-2 border-transparent py-1.5 pl-3 text-sm transition-colors"
                     >
                       {s.title.replace(/^\d+\. /, "")}
                     </a>
@@ -155,7 +155,7 @@ export default function CookiePolicyPage() {
                 <p className="text-text-secondary border-border-base mb-10 border-b pb-8 leading-relaxed">
                   This Cookie Policy explains how Modulifyr Enterprise Pvt. Ltd. ("we", "us", "our")
                   uses cookies and similar local storage technologies on{" "}
-                  <span className="text-brand-teal font-medium">modulifyr.com</span>. It supplements
+                  <span className="text-cta font-medium">modulifyr.com</span>. It supplements
                   our Privacy Policy and should be read together with it.
                 </p>
 
@@ -191,16 +191,16 @@ export default function CookiePolicyPage() {
               <div className="mt-6 flex flex-wrap gap-4">
                 <Link
                   href="/privacy"
-                  className="text-brand-teal text-sm font-medium hover:underline"
+                  className="text-cta text-sm font-medium hover:underline"
                 >
                   Privacy Policy →
                 </Link>
-                <Link href="/terms" className="text-brand-teal text-sm font-medium hover:underline">
+                <Link href="/terms" className="text-cta text-sm font-medium hover:underline">
                   Terms of Service →
                 </Link>
                 <Link
                   href="/contact"
-                  className="text-brand-teal text-sm font-medium hover:underline"
+                  className="text-cta text-sm font-medium hover:underline"
                 >
                   Contact Us →
                 </Link>

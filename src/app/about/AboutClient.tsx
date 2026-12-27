@@ -177,7 +177,7 @@ export default function AboutClient() {
           </p>
           <div className="flex flex-wrap justify-center gap-4 pt-4">
             <Button href={BOOKING_URL} external>
-              Book a free Consultation Today
+              Book a Free 20-Min Checkup
             </Button>
             <Button href="/services" variant="outline">
               Explore Packages
@@ -207,7 +207,7 @@ export default function AboutClient() {
                   key={idx}
                   className="bg-bg-main border-border-main space-y-4 rounded-2xl border p-8 shadow-sm transition-colors hover:border-[#2D738D]/50"
                 >
-                  <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#2D738D]/10 text-[#2D738D]">
+                  <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#2D738D]/10 text-cta">
                     <Icon className="h-6 w-6" />
                   </div>
                   <h3 className="text-h5 text-foreground font-bold">{principle.title}</h3>
@@ -273,7 +273,7 @@ export default function AboutClient() {
               >
                 <div className="space-y-4">
                   <div className="flex items-center gap-4">
-                    <div className="relative flex h-14 w-14 shrink-0 items-center justify-center overflow-hidden rounded-2xl bg-[#2D738D]/10 text-lg font-bold text-[#2D738D]">
+                    <div className="relative flex h-14 w-14 shrink-0 items-center justify-center overflow-hidden rounded-2xl bg-[#2D738D]/10 text-lg font-bold text-cta">
                       {member.isFounder ? (
                         <Image
                           src="/rijan-mainali.jpg"
@@ -306,7 +306,7 @@ export default function AboutClient() {
                       target="_blank"
                       rel="noopener noreferrer"
                       aria-label={`${member.fullName} LinkedIn`}
-                      className="text-text-alt p-1 transition-colors hover:text-[#2D738D]"
+                      className="text-text-alt p-1 transition-colors hover:text-cta"
                     >
                       <Linkedin className="h-4 w-4" />
                     </a>
@@ -317,7 +317,7 @@ export default function AboutClient() {
                       target="_blank"
                       rel="noopener noreferrer"
                       aria-label={`${member.fullName} Portfolio`}
-                      className="text-text-alt p-1 transition-colors hover:text-[#2D738D]"
+                      className="text-text-alt p-1 transition-colors hover:text-cta"
                     >
                       <ExternalLink className="h-4 w-4" />
                     </a>
@@ -404,7 +404,7 @@ export default function AboutClient() {
                   className="bg-bg-alt border-border-main space-y-4 rounded-2xl border p-6 shadow-sm"
                 >
                   <div className="border-border-main flex items-center gap-3 border-b pb-3">
-                    <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-[#2D738D]/10 text-[#2D738D]">
+                    <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-[#2D738D]/10 text-cta">
                       <Icon className="h-5 w-5" />
                     </div>
                     <h3 className="text-h5 text-foreground font-bold">{cat.category}</h3>
@@ -437,25 +437,25 @@ export default function AboutClient() {
           <div className="text-body2 text-text-alt flex flex-wrap justify-center gap-6 font-semibold">
             <a
               href={PHONE_HREF}
-              className="flex items-center gap-2 transition-colors hover:text-[#2D738D]"
+              className="flex items-center gap-2 transition-colors hover:text-cta"
             >
-              <Phone className="h-4 w-4 text-[#2D738D]" /> Call our team
+              <Phone className="h-4 w-4 text-cta" /> Call our team
             </a>
             <span>•</span>
             <a
               href={WHATSAPP_HREF}
               target="_blank"
               rel="noopener noreferrer"
-              className="flex items-center gap-2 transition-colors hover:text-[#2D738D]"
+              className="flex items-center gap-2 transition-colors hover:text-cta"
             >
-              <MessageSquare className="h-4 w-4 text-[#2D738D]" /> WhatsApp
+              <MessageSquare className="h-4 w-4 text-cta" /> WhatsApp
             </a>
             <span>•</span>
             <a
               href={`mailto:${CONTACT_EMAIL}`}
-              className="flex items-center gap-2 transition-colors hover:text-[#2D738D]"
+              className="flex items-center gap-2 transition-colors hover:text-cta"
             >
-              <Mail className="h-4 w-4 text-[#2D738D]" /> Email us
+              <Mail className="h-4 w-4 text-cta" /> Email us
             </a>
           </div>
 

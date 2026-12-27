@@ -32,12 +32,12 @@ export const staticPosts: never[] = [];
 export const posts = staticPosts;
 
 const categoryColors: Record<string, string> = {
-  Architecture: "bg-[#2D738D]/10 text-[#2D738D]",
+  Architecture: "bg-[#2D738D]/10 text-cta",
   Engineering: "bg-bg-alt text-foreground",
-  Backend: "bg-[#2D738D]/10 text-[#2D738D]",
+  Backend: "bg-[#2D738D]/10 text-cta",
   Frontend: "bg-bg-alt text-foreground",
-  DevOps: "bg-[#2D738D]/10 text-[#2D738D]",
-  Strategy: "bg-[#2D738D]/10 text-[#2D738D]",
+  DevOps: "bg-[#2D738D]/10 text-cta",
+  Strategy: "bg-[#2D738D]/10 text-cta",
 };
 
 export default async function BlogPage() {
@@ -56,7 +56,7 @@ export default async function BlogPage() {
         <div className="container-custom">
           <div className="max-w-3xl">
             <Reveal variant="fade-scale">
-              <span className="text-caption1 font-bold text-[#2D738D] mb-4 block tracking-wider uppercase">
+              <span className="text-caption1 font-bold text-cta mb-4 block tracking-wider uppercase">
                 Technical Log
               </span>
             </Reveal>
@@ -81,7 +81,7 @@ export default async function BlogPage() {
         <section className="bg-bg-alt/40 border-b border-border-main py-16 transition-colors duration-300">
           <div className="container-custom">
             <Reveal variant="fade-scale">
-              <p className="text-caption1 font-bold text-[#2D738D] mb-6 tracking-wider uppercase">
+              <p className="text-caption1 font-bold text-cta mb-6 tracking-wider uppercase">
                 Featured Post
               </p>
             </Reveal>
@@ -159,7 +159,7 @@ export default async function BlogPage() {
                       >
                         {post.category}
                       </span>
-                      <CardTitle className="group-hover:text-[#2D738D] mb-3 text-h5 transition-colors">
+                      <CardTitle className="group-hover:text-cta mb-3 text-h5 transition-colors">
                         {post.title}
                       </CardTitle>
                       <p className="text-body2 text-text-alt mb-4 flex-grow leading-relaxed">
@@ -172,7 +172,7 @@ export default async function BlogPage() {
                           </span>
                           <span>{post.date}</span>
                         </div>
-                        <span className="text-caption1 font-bold text-[#2D738D] flex items-center gap-1">
+                        <span className="text-caption1 font-bold text-cta flex items-center gap-1">
                           Read <ArrowRight className="h-3 w-3" />
                         </span>
                       </div>

@@ -4,10 +4,11 @@ import { getDemosWithScreenshots } from "@/lib/demos-server";
 import { DemoSiteCard } from "@/components/ui/DemoSiteCard";
 
 export function FeaturedCaseStudy() {
-  const demos = getDemosWithScreenshots();
+  // The hotel demo is already shown in the hero.
+  const demos = getDemosWithScreenshots().filter((demo) => demo.id !== "lantern-house");
 
   return (
-    <section className="bg-background text-on-background relative overflow-hidden py-20 transition-colors duration-300 md:py-24">
+    <section className="bg-background text-on-background relative overflow-hidden py-14 transition-colors duration-300 md:py-16">
       <div className="container-custom">
         <div className="mb-10 flex flex-col justify-between gap-6 md:flex-row md:items-end">
           <div className="max-w-2xl">
@@ -18,8 +19,8 @@ export function FeaturedCaseStudy() {
               Explore live demo sites in your browser
             </h2>
             <p className="text-on-surface-variant mt-3 text-base leading-relaxed">
-              Four live demo sites built for fictional businesses—open any one to inspect layouts
-              and inquiry flows with no sign-up needed.
+              Demo sites built for fictional businesses. Open any one to inspect layouts and
+              inquiry flows with no sign-up needed.
             </p>
           </div>
 
@@ -32,7 +33,7 @@ export function FeaturedCaseStudy() {
           </Link>
         </div>
 
-        <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
+        <div className="grid grid-cols-1 gap-6 md:grid-cols-3">
           {demos.map((demo) => (
             <DemoSiteCard key={demo.id} demo={demo} />
           ))}

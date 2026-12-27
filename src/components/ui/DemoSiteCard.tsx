@@ -14,6 +14,15 @@ export function DemoSiteCard({ demo }: DemoSiteCardProps) {
       rel="noopener noreferrer"
       className="group border-border-base bg-surface hover:border-cta/60 focus-visible:ring-cta flex h-full flex-col overflow-hidden rounded-2xl border shadow-sm transition-colors duration-200 focus-visible:ring-2 focus-visible:outline-none"
     >
+      {!demo.hasScreenshot && (
+        <div
+          aria-hidden="true"
+          className="border-border-base bg-bg-alt text-on-background flex aspect-[16/10] w-full items-center justify-center border-b px-6 text-center text-2xl font-bold"
+        >
+          {demo.name}
+        </div>
+      )}
+
       {demo.hasScreenshot && (
         <div className="border-border-base relative aspect-[16/10] w-full overflow-hidden border-b">
           <Image

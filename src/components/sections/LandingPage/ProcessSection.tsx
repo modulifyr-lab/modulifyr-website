@@ -101,7 +101,7 @@ export function ProcessSection() {
   };
 
   return (
-    <section className="bg-background text-on-background relative overflow-hidden py-20 transition-colors duration-300 md:py-24">
+    <section className="bg-background text-on-background relative overflow-hidden py-14 transition-colors duration-300 md:py-16">
       <div className="container-custom">
         {/* Header */}
         <div className="mb-12 max-w-full">
@@ -190,7 +190,7 @@ export function ProcessSection() {
 
             {/* Content re-mounts per step so the fade replays on change */}
             <div key={current.id} className="animate-process-in relative">
-              <p className="text-on-surface-variant/70 text-sm">{current.title}</p>
+              <p className="text-on-surface-variant text-sm">{current.title}</p>
 
               <p className="text-on-background mt-8 max-w-xl text-lg leading-relaxed">
                 {current.description}

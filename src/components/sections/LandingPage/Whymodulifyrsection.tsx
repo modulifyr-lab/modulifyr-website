@@ -93,7 +93,7 @@ const REASONS: Reason[] = [
 
 export function WhyModulifyrSection() {
   return (
-    <section className="bg-background text-on-background relative overflow-hidden py-20 transition-colors duration-300 md:py-24">
+    <section className="bg-background text-on-background relative overflow-hidden py-14 transition-colors duration-300 md:py-16">
       <div className="container-custom relative">
         {/* Header */}
         <div className="max-w-4xl">

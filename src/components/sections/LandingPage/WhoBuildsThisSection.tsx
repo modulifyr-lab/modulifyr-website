@@ -4,7 +4,7 @@ import { ArrowRight } from "lucide-react";
 
 export function WhoBuildsThisSection() {
   return (
-    <section className="bg-bg-alt/60 border-border-base border-y py-20 transition-colors duration-300 md:py-24">
+    <section className="bg-bg-alt/60 border-border-base border-y py-14 transition-colors duration-300 md:py-16">
       <div className="container-custom">
         <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-12 lg:gap-16">
           {/* LEFT: Founder, intro */}

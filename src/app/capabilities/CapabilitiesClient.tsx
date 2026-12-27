@@ -73,7 +73,7 @@ const stackByType = [
   {
     type: "Launch Kit Websites",
     icon: Layout,
-    color: "text-[#2D738D]",
+    color: "text-cta",
     bg: "bg-[#2D738D]/10",
     primary: "Next.js + Tailwind CSS",
     notes: "Modular component system built for fast 3–7 day launches",
@@ -93,7 +93,7 @@ const stackByType = [
   {
     type: "Strategy Sprint Architecture",
     icon: Code2,
-    color: "text-brand-teal",
+    color: "text-cta",
     bg: "bg-brand-teal/10",
     primary: "TypeScript + Next.js + Hono + PostgreSQL",
     notes: "Architecture, schema & integration blueprints scoped before build",
@@ -116,7 +116,7 @@ const stackByType = [
   {
     type: "Automation Layer & Integrations",
     icon: Server,
-    color: "text-[#2D738D]",
+    color: "text-cta",
     bg: "bg-[#2D738D]/10",
     primary: "n8n + Webhooks + TypeScript",
     notes: "Retry-safe workflows connecting forms, WhatsApp, Notion, Sheets, and payments",
@@ -332,7 +332,7 @@ export default function CapabilitiesClient() {
                     {["Pull request", "Lint", "Test", "Build", "Security checks", "Deploy"].map(
                       (step, i) => (
                         <div key={step} className="flex items-center gap-2">
-                          <span className="bg-[#2D738D]/10 text-[#2D738D] rounded-full px-3 py-1 text-xs font-bold">
+                          <span className="bg-[#2D738D]/10 text-cta rounded-full px-3 py-1 text-xs font-bold">
                             {step}
                           </span>
                           {i < 5 && <span className="text-text-muted text-xs">→</span>}
@@ -346,7 +346,7 @@ export default function CapabilitiesClient() {
               <div className="grid grid-cols-1 gap-6 md:grid-cols-3">
                 <Reveal variant="fade-up" delay={100}>
                   <div className="flex h-full flex-col gap-6">
-                    <ShieldCheck className="text-brand-teal h-12 w-12" />
+                    <ShieldCheck className="text-cta h-12 w-12" />
                     <h3 className="font-heading text-foreground text-lg font-bold">
                       Security-First
                     </h3>
@@ -358,7 +358,7 @@ export default function CapabilitiesClient() {
                 </Reveal>
                 <Reveal variant="fade-up" delay={200}>
                   <div className="flex h-full flex-col gap-6">
-                    <Lock className="text-[#2D738D] h-12 w-12" />
+                    <Lock className="text-cta h-12 w-12" />
                     <h3 className="font-heading text-foreground text-lg font-bold">Data Privacy</h3>
                     <p className="text-text-secondary text-sm leading-relaxed">
                       PII handled with highest standards of confidentiality. Data flow diagrams
@@ -416,8 +416,8 @@ export default function CapabilitiesClient() {
                   </div>
                   <span className="text-text-secondary text-sm">{row.reason}</span>
                   <div className="flex items-center gap-2">
-                    <CheckCircle2 className="text-brand-teal h-4 w-4 shrink-0" />
-                    <span className="text-brand-teal text-sm font-semibold">{row.useInstead}</span>
+                    <CheckCircle2 className="text-cta h-4 w-4 shrink-0" />
+                    <span className="text-cta text-sm font-semibold">{row.useInstead}</span>
                   </div>
                 </div>
               ))}
@@ -446,7 +446,7 @@ export default function CapabilitiesClient() {
               <Reveal key={item.q} variant="fade-scale" delay={i * 50}>
                 <div className="border-border-base flex h-full items-center justify-between rounded-xl border bg-bg-alt px-5 py-4">
                   <span className="text-text-secondary text-sm">{item.q}</span>
-                  <span className="text-[#2D738D] ml-4 shrink-0 text-sm font-bold">
+                  <span className="text-cta ml-4 shrink-0 text-sm font-bold">
                     → {item.a}
                   </span>
                 </div>

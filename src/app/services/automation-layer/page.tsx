@@ -180,7 +180,7 @@ export default function AutomationLayerPage() {
               <Reveal key={i} variant="fade-scale" delay={i * 100}>
                 <div className="flex h-full gap-4">
                   <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#2D738D]/10">
-                    <item.icon className="h-5 w-5 text-[#2D738D]" />
+                    <item.icon className="h-5 w-5 text-cta" />
                   </div>
                   <div>
                     <h3 className="text-foreground mb-1 text-sm font-bold">{item.label}</h3>
@@ -288,7 +288,7 @@ export default function AutomationLayerPage() {
                     <ul className="space-y-2">
                       {tier.included.map((d, j) => (
                         <li key={j} className="text-text-secondary flex items-start gap-2 text-sm">
-                          <CheckCircle2 className="text-brand-teal mt-0.5 h-4 w-4 shrink-0" />
+                          <CheckCircle2 className="text-cta mt-0.5 h-4 w-4 shrink-0" />
                           {d}
                         </li>
                       ))}
@@ -336,19 +336,19 @@ export default function AutomationLayerPage() {
           <Reveal variant="fade-scale">
             <div className="border-border-base bg-bg-alt max-w-3xl rounded-2xl border p-8">
               <div className="mb-4 flex items-start gap-3">
-                <AlertCircle className="mt-0.5 h-5 w-5 shrink-0 text-[#2D738D]" />
+                <AlertCircle className="mt-0.5 h-5 w-5 shrink-0 text-cta" />
                 <h3 className="text-foreground font-bold">
                   How accounts &amp; third-party tools work
                 </h3>
               </div>
               <ul className="text-text-secondary space-y-2 text-sm">
                 <li className="flex items-start gap-2">
-                  <ChevronRight className="mt-0.5 h-4 w-4 shrink-0 text-[#2D738D]" />
+                  <ChevronRight className="mt-0.5 h-4 w-4 shrink-0 text-cta" />
                   You provide admin/API credentials during setup so we can wire and test live flows
                   end to end
                 </li>
                 <li className="flex items-start gap-2">
-                  <ChevronRight className="mt-0.5 h-4 w-4 shrink-0 text-[#2D738D]" />
+                  <ChevronRight className="mt-0.5 h-4 w-4 shrink-0 text-cta" />
                   All connected accounts (n8n, Make, Zapier, Sparrow/Aakash SMS credits, CRMs) stay
                   in your business name and are billed directly by those providers at cost
                 </li>

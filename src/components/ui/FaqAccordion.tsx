@@ -73,7 +73,7 @@ export function FaqAccordion({
                     className="border-cta text-cta hover:bg-cta/10 inline-flex w-full cursor-pointer items-center justify-center gap-2 rounded-full border bg-transparent px-4 py-3 text-sm font-medium transition-colors duration-150 ease-in sm:px-5"
                   >
                     <Phone className="h-4 w-4 shrink-0" />
-                    Book a free Discovery Call
+                    Book a Free 20-Min Checkup
                   </Button>
                 </div>
               </div>
